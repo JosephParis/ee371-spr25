@@ -1,0 +1,65 @@
+`timescale 1ns / 1ps
+
+module line_drawer_tb();
+
+    logic clk;
+    logic reset;
+    logic [10:0] x0, y0, x1, y1;
+    logic [10:0] x, y;
+    logic done;
+
+    line_drawer dut (.clk(clk), .reset(reset), .x0(x0), .y0(y0), 
+	 .x1(x1), .y1(y1), .x(x), .y(y), .done(done));
+
+    initial clk = 0;
+    always #10 clk = ~clk;
+
+    initial begin
+        reset = 0;
+        x0 = 0; y0 = 0; x1 = 0; y1 = 0;
+        #100;
+
+        // Gradual Right-Up
+        x0 = 20; y0 = 40; x1 = 80; y1 = 30;
+        reset = 1; @(posedge clk); reset = 0;
+        while (!done) @(posedge clk);
+
+        // Gradual Left-Down
+        x0 = 80; y0 = 30; x1 = 20; y1 = 40;
+        reset = 1; @(posedge clk); reset = 0;
+        while (!done) @(posedge clk);
+
+        // Gradual Left-Up
+        x0 = 80; y0 = 40; x1 = 20; y1 = 30;
+        reset = 1; @(posedge clk); reset = 0;
+        while (!done) @(posedge clk);
+
+        // Gradual Right-Down
+        x0 = 20; y0 = 30; x1 = 80; y1 = 40;
+        reset = 1; @(posedge clk); reset = 0;
+        while (!done) @(posedge clk);
+
+        // Steep Right-Up
+        x0 = 40; y0 = 80; x1 = 50; y1 = 20;
+        reset = 1; @(posedge clk); reset = 0;
+        while (!done) @(posedge clk);
+
+        // Steep Left-Down
+        x0 = 50; y0 = 20; x1 = 40; y1 = 80;
+        reset = 1; @(posedge clk); reset = 0;
+        while (!done) @(posedge clk);
+
+        // Steep Left-Up
+        x0 = 50; y0 = 80; x1 = 40; y1 = 20;
+        reset = 1; @(posedge clk); reset = 0;
+        while (!done) @(posedge clk);
+
+        // Steep Right-Down
+        x0 = 40; y0 = 20; x1 = 50; y1 = 80;
+        reset = 1; @(posedge clk); reset = 0;
+        while (!done) @(posedge clk);
+
+        $stop;
+    end
+
+endmodule

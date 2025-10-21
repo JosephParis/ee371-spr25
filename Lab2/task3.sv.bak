@@ -1,0 +1,9 @@
+module task3 (clock, data, rdaddress, wraddress, wren, q);
+	input logic clock, wren;
+	input logic [4:0] rdaddress, wraddress;
+	input logic [2:0] data;
+	output logic [2:0] q;
+	
+	ram32x3port2 memory (.clock, .data, .rdaddress, .wraddress, .wren, .q);
+
+endmodule

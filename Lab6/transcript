@@ -1,0 +1,1882 @@
+# Reading C:/intelFPGA_lite/17.0/modelsim_ase/tcl/vsim/pref.tcl
+do ru
+# Cannot open macro file: ru
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:55 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 16:00:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./blackjack_score.sv 
+# -- Compiling module blackjack_score
+# 
+# Top level modules:
+# 	blackjack_score
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_control.sv 
+# -- Compiling module deck_shuffler_control
+# 
+# Top level modules:
+# 	deck_shuffler_control
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_datapath.sv 
+# -- Compiling module deck_shuffler_datapath
+# 
+# Top level modules:
+# 	deck_shuffler_datapath
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./game.sv 
+# -- Compiling module game
+# 
+# Top level modules:
+# 	game
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./game_control.sv 
+# -- Compiling module game_control
+# 
+# Top level modules:
+# 	game_control
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./game_datapath.sv 
+# -- Compiling module game_datapath
+# 
+# Top level modules:
+# 	game_datapath
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./hand_drawer.sv 
+# -- Compiling module hand_drawer
+# 
+# Top level modules:
+# 	hand_drawer
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 16:00:56 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:56 on Jun 10,2025
+# vlog -reportprogress 300 ./game_tb.sv 
+# -- Compiling module game_tb
+# 
+# Top level modules:
+# 	game_tb
+# End time: 16:00:57 on Jun 10,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:57 on Jun 10,2025
+# vlog -reportprogress 300 ./seg7.sv 
+# -- Compiling module seg7
+# 
+# Top level modules:
+# 	seg7
+# End time: 16:00:57 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:00:57 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC_tb.sv 
+# -- Compiling module DE1_SoC_tb
+# 
+# Top level modules:
+# 	DE1_SoC_tb
+# End time: 16:00:57 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work DE1_SoC_tb 
+# Start time: 16:00:59 on Jun 10,2025
+# Loading sv_std.std
+# Loading work.DE1_SoC_tb
+# Loading work.DE1_SoC
+# Loading work.VGA_framebuffer
+# Loading work.clock_divider
+# Loading work.line_drawer_save
+# Loading work.line_drawer_datapath
+# Loading work.line_drawer_control
+# Loading work.game
+# Loading work.game_control
+# Loading work.game_datapath
+# Loading work.blackjack_score
+# Loading work.deck_shuffler_datapath
+# Loading work.deck_shuffler_control
+# Loading work.hand_drawer
+# Loading work.seg7
+# ** Warning: (vsim-3015) ./game_datapath.sv(69): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/blackjack/data/score_keeper_p File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./game_datapath.sv(73): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/blackjack/data/score_keeper_d File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(175): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex5 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(176): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex4 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(177): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex3 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(178): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex2 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(179): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex1 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(180): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex0 File: ./seg7.sv
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : ./DE1_SoC_tb.sv(54)
+#    Time: 13270 ps  Iteration: 1  Instance: /DE1_SoC_tb
+# Break in Module DE1_SoC_tb at ./DE1_SoC_tb.sv line 54
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./blackjack_score.sv 
+# -- Compiling module blackjack_score
+# 
+# Top level modules:
+# 	blackjack_score
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_control.sv 
+# -- Compiling module deck_shuffler_control
+# 
+# Top level modules:
+# 	deck_shuffler_control
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_datapath.sv 
+# -- Compiling module deck_shuffler_datapath
+# 
+# Top level modules:
+# 	deck_shuffler_datapath
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./game.sv 
+# -- Compiling module game
+# 
+# Top level modules:
+# 	game
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./game_control.sv 
+# -- Compiling module game_control
+# 
+# Top level modules:
+# 	game_control
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./game_datapath.sv 
+# -- Compiling module game_datapath
+# 
+# Top level modules:
+# 	game_datapath
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./hand_drawer.sv 
+# -- Compiling module hand_drawer
+# 
+# Top level modules:
+# 	hand_drawer
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:17 on Jun 10,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 16:05:17 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:18 on Jun 10,2025
+# vlog -reportprogress 300 ./game_tb.sv 
+# -- Compiling module game_tb
+# 
+# Top level modules:
+# 	game_tb
+# End time: 16:05:18 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:18 on Jun 10,2025
+# vlog -reportprogress 300 ./seg7.sv 
+# -- Compiling module seg7
+# 
+# Top level modules:
+# 	seg7
+# End time: 16:05:18 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:05:18 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC_tb.sv 
+# -- Compiling module DE1_SoC_tb
+# ** Error: (vlog-13069) ./DE1_SoC_tb.sv(54): near "<": syntax error, unexpected '<'.
+# ** Error: (vlog-13069) ./DE1_SoC_tb.sv(55): near "<": syntax error, unexpected '<'.
+# End time: 16:05:18 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/intelFPGA_lite/17.0/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./runlab.do line 22
+# C:/intelFPGA_lite/17.0/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog "./DE1_SoC_tb.sv""
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:07 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 16:06:07 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:07 on Jun 10,2025
+# vlog -reportprogress 300 ./blackjack_score.sv 
+# -- Compiling module blackjack_score
+# 
+# Top level modules:
+# 	blackjack_score
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_control.sv 
+# -- Compiling module deck_shuffler_control
+# 
+# Top level modules:
+# 	deck_shuffler_control
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_datapath.sv 
+# -- Compiling module deck_shuffler_datapath
+# 
+# Top level modules:
+# 	deck_shuffler_datapath
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./game.sv 
+# -- Compiling module game
+# 
+# Top level modules:
+# 	game
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./game_control.sv 
+# -- Compiling module game_control
+# 
+# Top level modules:
+# 	game_control
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./game_datapath.sv 
+# -- Compiling module game_datapath
+# 
+# Top level modules:
+# 	game_datapath
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./hand_drawer.sv 
+# -- Compiling module hand_drawer
+# 
+# Top level modules:
+# 	hand_drawer
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./game_tb.sv 
+# -- Compiling module game_tb
+# 
+# Top level modules:
+# 	game_tb
+# End time: 16:06:08 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:08 on Jun 10,2025
+# vlog -reportprogress 300 ./seg7.sv 
+# -- Compiling module seg7
+# 
+# Top level modules:
+# 	seg7
+# End time: 16:06:09 on Jun 10,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:09 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC_tb.sv 
+# -- Compiling module DE1_SoC_tb
+# ** Error: (vlog-13069) ./DE1_SoC_tb.sv(54): near "<": syntax error, unexpected '<'.
+# ** Error: (vlog-13069) ./DE1_SoC_tb.sv(55): near "<": syntax error, unexpected '<'.
+# End time: 16:06:09 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/intelFPGA_lite/17.0/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./runlab.do line 22
+# C:/intelFPGA_lite/17.0/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog "./DE1_SoC_tb.sv""
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:29 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 16:06:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:29 on Jun 10,2025
+# vlog -reportprogress 300 ./blackjack_score.sv 
+# -- Compiling module blackjack_score
+# 
+# Top level modules:
+# 	blackjack_score
+# End time: 16:06:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:29 on Jun 10,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 16:06:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:29 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_control.sv 
+# -- Compiling module deck_shuffler_control
+# 
+# Top level modules:
+# 	deck_shuffler_control
+# End time: 16:06:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:29 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_datapath.sv 
+# -- Compiling module deck_shuffler_datapath
+# 
+# Top level modules:
+# 	deck_shuffler_datapath
+# End time: 16:06:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:29 on Jun 10,2025
+# vlog -reportprogress 300 ./game.sv 
+# -- Compiling module game
+# 
+# Top level modules:
+# 	game
+# End time: 16:06:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:29 on Jun 10,2025
+# vlog -reportprogress 300 ./game_control.sv 
+# -- Compiling module game_control
+# 
+# Top level modules:
+# 	game_control
+# End time: 16:06:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:30 on Jun 10,2025
+# vlog -reportprogress 300 ./game_datapath.sv 
+# -- Compiling module game_datapath
+# 
+# Top level modules:
+# 	game_datapath
+# End time: 16:06:30 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:30 on Jun 10,2025
+# vlog -reportprogress 300 ./hand_drawer.sv 
+# -- Compiling module hand_drawer
+# 
+# Top level modules:
+# 	hand_drawer
+# End time: 16:06:30 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:30 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 16:06:30 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:30 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 16:06:30 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:30 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 16:06:30 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:30 on Jun 10,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 16:06:30 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:30 on Jun 10,2025
+# vlog -reportprogress 300 ./game_tb.sv 
+# -- Compiling module game_tb
+# 
+# Top level modules:
+# 	game_tb
+# End time: 16:06:30 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:30 on Jun 10,2025
+# vlog -reportprogress 300 ./seg7.sv 
+# -- Compiling module seg7
+# 
+# Top level modules:
+# 	seg7
+# End time: 16:06:30 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:06:30 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC_tb.sv 
+# -- Compiling module DE1_SoC_tb
+# 
+# Top level modules:
+# 	DE1_SoC_tb
+# End time: 16:06:30 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 16:06:31 on Jun 10,2025, Elapsed time: 0:05:32
+# Errors: 10, Warnings: 8
+# vsim -voptargs=""+acc"" -t 1ps -lib work DE1_SoC_tb 
+# Start time: 16:06:31 on Jun 10,2025
+# Loading sv_std.std
+# Loading work.DE1_SoC_tb
+# Loading work.DE1_SoC
+# Loading work.VGA_framebuffer
+# Loading work.clock_divider
+# Loading work.line_drawer_save
+# Loading work.line_drawer_datapath
+# Loading work.line_drawer_control
+# Loading work.game
+# Loading work.game_control
+# Loading work.game_datapath
+# Loading work.blackjack_score
+# Loading work.deck_shuffler_datapath
+# Loading work.deck_shuffler_control
+# Loading work.hand_drawer
+# Loading work.seg7
+# ** Warning: (vsim-3015) ./game_datapath.sv(69): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/blackjack/data/score_keeper_p File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./game_datapath.sv(73): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/blackjack/data/score_keeper_d File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(175): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex5 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(176): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex4 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(177): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex3 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(178): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex2 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(179): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex1 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(180): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex0 File: ./seg7.sv
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : ./DE1_SoC_tb.sv(78)
+#    Time: 31330 ps  Iteration: 1  Instance: /DE1_SoC_tb
+# Break in Module DE1_SoC_tb at ./DE1_SoC_tb.sv line 78
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:54 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 16:07:54 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:54 on Jun 10,2025
+# vlog -reportprogress 300 ./blackjack_score.sv 
+# -- Compiling module blackjack_score
+# 
+# Top level modules:
+# 	blackjack_score
+# End time: 16:07:54 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:54 on Jun 10,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_control.sv 
+# -- Compiling module deck_shuffler_control
+# 
+# Top level modules:
+# 	deck_shuffler_control
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_datapath.sv 
+# -- Compiling module deck_shuffler_datapath
+# 
+# Top level modules:
+# 	deck_shuffler_datapath
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./game.sv 
+# -- Compiling module game
+# 
+# Top level modules:
+# 	game
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./game_control.sv 
+# -- Compiling module game_control
+# 
+# Top level modules:
+# 	game_control
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./game_datapath.sv 
+# -- Compiling module game_datapath
+# 
+# Top level modules:
+# 	game_datapath
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./hand_drawer.sv 
+# -- Compiling module hand_drawer
+# 
+# Top level modules:
+# 	hand_drawer
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./game_tb.sv 
+# -- Compiling module game_tb
+# 
+# Top level modules:
+# 	game_tb
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./seg7.sv 
+# -- Compiling module seg7
+# 
+# Top level modules:
+# 	seg7
+# End time: 16:07:55 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:07:55 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC_tb.sv 
+# -- Compiling module DE1_SoC_tb
+# 
+# Top level modules:
+# 	DE1_SoC_tb
+# End time: 16:07:56 on Jun 10,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 16:07:56 on Jun 10,2025, Elapsed time: 0:01:25
+# Errors: 0, Warnings: 8
+# vsim -voptargs=""+acc"" -t 1ps -lib work DE1_SoC_tb 
+# Start time: 16:07:57 on Jun 10,2025
+# Loading sv_std.std
+# Loading work.DE1_SoC_tb
+# Loading work.DE1_SoC
+# Loading work.VGA_framebuffer
+# Loading work.clock_divider
+# Loading work.line_drawer_save
+# Loading work.line_drawer_datapath
+# Loading work.line_drawer_control
+# Loading work.game
+# Loading work.game_control
+# Loading work.game_datapath
+# Loading work.blackjack_score
+# Loading work.deck_shuffler_datapath
+# Loading work.deck_shuffler_control
+# Loading work.hand_drawer
+# Loading work.seg7
+# ** Warning: (vsim-3015) ./game_datapath.sv(69): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/blackjack/data/score_keeper_p File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./game_datapath.sv(73): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/blackjack/data/score_keeper_d File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(175): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex5 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(176): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex4 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(177): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex3 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(178): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex2 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(179): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex1 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(180): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex0 File: ./seg7.sv
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : ./DE1_SoC_tb.sv(78)
+#    Time: 31330 ps  Iteration: 1  Instance: /DE1_SoC_tb
+# Break in Module DE1_SoC_tb at ./DE1_SoC_tb.sv line 78
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 16:09:51 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./blackjack_score.sv 
+# -- Compiling module blackjack_score
+# 
+# Top level modules:
+# 	blackjack_score
+# End time: 16:09:51 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 16:09:51 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_control.sv 
+# -- Compiling module deck_shuffler_control
+# 
+# Top level modules:
+# 	deck_shuffler_control
+# End time: 16:09:51 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_datapath.sv 
+# -- Compiling module deck_shuffler_datapath
+# 
+# Top level modules:
+# 	deck_shuffler_datapath
+# End time: 16:09:51 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./game.sv 
+# -- Compiling module game
+# 
+# Top level modules:
+# 	game
+# End time: 16:09:51 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./game_control.sv 
+# -- Compiling module game_control
+# 
+# Top level modules:
+# 	game_control
+# End time: 16:09:51 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./game_datapath.sv 
+# -- Compiling module game_datapath
+# 
+# Top level modules:
+# 	game_datapath
+# End time: 16:09:51 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./hand_drawer.sv 
+# -- Compiling module hand_drawer
+# 
+# Top level modules:
+# 	hand_drawer
+# End time: 16:09:51 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 16:09:51 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:51 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 16:09:52 on Jun 10,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:52 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 16:09:52 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:52 on Jun 10,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 16:09:52 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:52 on Jun 10,2025
+# vlog -reportprogress 300 ./game_tb.sv 
+# -- Compiling module game_tb
+# 
+# Top level modules:
+# 	game_tb
+# End time: 16:09:52 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:52 on Jun 10,2025
+# vlog -reportprogress 300 ./seg7.sv 
+# -- Compiling module seg7
+# 
+# Top level modules:
+# 	seg7
+# End time: 16:09:52 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:09:52 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC_tb.sv 
+# -- Compiling module DE1_SoC_tb
+# 
+# Top level modules:
+# 	DE1_SoC_tb
+# End time: 16:09:52 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 16:09:53 on Jun 10,2025, Elapsed time: 0:01:56
+# Errors: 0, Warnings: 8
+# vsim -voptargs=""+acc"" -t 1ps -lib work DE1_SoC_tb 
+# Start time: 16:09:53 on Jun 10,2025
+# Loading sv_std.std
+# Loading work.DE1_SoC_tb
+# Loading work.DE1_SoC
+# Loading work.VGA_framebuffer
+# Loading work.clock_divider
+# Loading work.line_drawer_save
+# Loading work.line_drawer_datapath
+# Loading work.line_drawer_control
+# Loading work.game
+# Loading work.game_control
+# Loading work.game_datapath
+# Loading work.blackjack_score
+# Loading work.deck_shuffler_datapath
+# Loading work.deck_shuffler_control
+# Loading work.hand_drawer
+# Loading work.seg7
+# ** Warning: (vsim-3015) ./game_datapath.sv(69): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/blackjack/data/score_keeper_p File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./game_datapath.sv(73): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/blackjack/data/score_keeper_d File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(175): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex5 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(176): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex4 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(177): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex3 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(178): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex2 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(179): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex1 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(180): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/uut/hex0 File: ./seg7.sv
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : ./DE1_SoC_tb.sv(78)
+#    Time: 34930 ps  Iteration: 1  Instance: /DE1_SoC_tb
+# Break in Module DE1_SoC_tb at ./DE1_SoC_tb.sv line 78
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:44 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 16:13:44 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:44 on Jun 10,2025
+# vlog -reportprogress 300 ./blackjack_score.sv 
+# -- Compiling module blackjack_score
+# 
+# Top level modules:
+# 	blackjack_score
+# End time: 16:13:44 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:44 on Jun 10,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 16:13:44 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:44 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_control.sv 
+# -- Compiling module deck_shuffler_control
+# 
+# Top level modules:
+# 	deck_shuffler_control
+# End time: 16:13:44 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:44 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_datapath.sv 
+# -- Compiling module deck_shuffler_datapath
+# 
+# Top level modules:
+# 	deck_shuffler_datapath
+# End time: 16:13:44 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:44 on Jun 10,2025
+# vlog -reportprogress 300 ./game.sv 
+# -- Compiling module game
+# 
+# Top level modules:
+# 	game
+# End time: 16:13:44 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:44 on Jun 10,2025
+# vlog -reportprogress 300 ./game_control.sv 
+# -- Compiling module game_control
+# 
+# Top level modules:
+# 	game_control
+# End time: 16:13:45 on Jun 10,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:45 on Jun 10,2025
+# vlog -reportprogress 300 ./game_datapath.sv 
+# -- Compiling module game_datapath
+# 
+# Top level modules:
+# 	game_datapath
+# End time: 16:13:45 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:45 on Jun 10,2025
+# vlog -reportprogress 300 ./hand_drawer.sv 
+# -- Compiling module hand_drawer
+# 
+# Top level modules:
+# 	hand_drawer
+# End time: 16:13:45 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:45 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 16:13:45 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:45 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 16:13:45 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:45 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 16:13:45 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:45 on Jun 10,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 16:13:45 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:45 on Jun 10,2025
+# vlog -reportprogress 300 ./game_tb.sv 
+# -- Compiling module game_tb
+# 
+# Top level modules:
+# 	game_tb
+# End time: 16:13:45 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:45 on Jun 10,2025
+# vlog -reportprogress 300 ./seg7.sv 
+# -- Compiling module seg7
+# 
+# Top level modules:
+# 	seg7
+# End time: 16:13:45 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:13:45 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC_tb.sv 
+# -- Compiling module DE1_SoC_tb
+# 
+# Top level modules:
+# 	DE1_SoC_tb
+# End time: 16:13:45 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 16:13:46 on Jun 10,2025, Elapsed time: 0:03:53
+# Errors: 0, Warnings: 8
+# vsim -voptargs=""+acc"" -t 1ps -lib work DE1_SoC_tb 
+# Start time: 16:13:46 on Jun 10,2025
+# Loading sv_std.std
+# Loading work.DE1_SoC_tb
+# Loading work.DE1_SoC
+# Loading work.VGA_framebuffer
+# Loading work.clock_divider
+# Loading work.line_drawer_save
+# Loading work.line_drawer_datapath
+# Loading work.line_drawer_control
+# Loading work.game
+# Loading work.game_control
+# Loading work.game_datapath
+# Loading work.blackjack_score
+# Loading work.deck_shuffler_datapath
+# Loading work.deck_shuffler_control
+# Loading work.hand_drawer
+# Loading work.seg7
+# ** Warning: (vsim-3015) ./game_datapath.sv(69): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/blackjack/data/score_keeper_p File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./game_datapath.sv(73): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/blackjack/data/score_keeper_d File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(175): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex5 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(176): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex4 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(177): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex3 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(178): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex2 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(179): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex1 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(180): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex0 File: ./seg7.sv
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/clk'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 21
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/compute'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 22
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/d_hand'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 23
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/d_lt_17'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 24
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/d_score'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 25
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/deal_dealer'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 26
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/deal_player'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 27
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/done'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 28
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/done_shuffling'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 29
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/load_regs'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 30
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/p_eq_21'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 31
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/p_hand'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 32
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/p_hit'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 33
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/p_lt_21'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 34
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/p_score'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 35
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/p_stand'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 36
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/ready'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 37
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/reset'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 38
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/shuffle'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 39
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/start'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 40
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack/winner'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 41
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/CARD_SPACING'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 42
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/START_X'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 43
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/START_Y'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 44
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/border_done'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 45
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/border_index'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 46
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/card_done'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 47
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/card_index'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 48
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/clk'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 49
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/hand'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 50
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/line_done'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 51
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/line_index'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 52
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/reset'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 53
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/state'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 54
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/valid_card'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 55
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/x0'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 56
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/x1'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 57
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/x_base'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 58
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/y0'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 59
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/y1'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 60
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_drawer/y_base'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 61
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/CARD_SPACING'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 62
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/START_X'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 63
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/START_Y'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 64
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/border_done'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 65
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/border_index'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 66
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/card_done'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 67
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/card_index'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 68
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/clk'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 69
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/hand'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 70
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/line_done'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 71
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/line_index'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 72
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/reset'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 73
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/state'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 74
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/valid_card'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 75
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/x0'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 76
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/x1'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 77
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/x_base'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 78
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/y0'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 79
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/y1'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 80
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_drawer/y_base'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 81
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/clk'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 82
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/done'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 83
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/draw'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 84
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/flip_axes'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 85
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/is_steep'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 86
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/load_points'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 87
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/load_regs'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 88
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/ready'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 89
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/reset'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 90
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/start'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 91
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/swap_points'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 92
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/update'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 93
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/x'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 94
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/x0'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 95
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/x0_gt_x1'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 96
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/x1'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 97
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/xstart_eq_xend'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 98
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/y'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 99
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/y0'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 100
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/lines/y1'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 101
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/blackjack_done'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 102
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/CLOCK_50'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 103
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/color'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 104
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_hand'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 105
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/d_score'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 106
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/divided_clocks'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 107
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/done'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 108
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/done_shuffling'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 109
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/HEX0'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 110
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/HEX1'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 111
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/HEX2'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 112
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/HEX3'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 113
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/HEX4'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 114
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/HEX5'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 115
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/index'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 116
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/KEY'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 117
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/LEDR'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 118
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_hand'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 119
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_hit'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 120
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_score'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 121
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/p_stand'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 122
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/ready'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 123
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/reset'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 124
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/slow_clk'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 125
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/SW'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 126
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/VGA_B'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 127
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/VGA_BLANK_N'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 128
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/VGA_CLK'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 129
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/VGA_G'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 130
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/VGA_HS'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 131
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/VGA_R'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 132
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/VGA_SYNC_N'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 133
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/VGA_VS'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 134
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/winner'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 135
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/x'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 136
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/x0'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 137
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/x0_d'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 138
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/x0_p'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 139
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/x1'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 140
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/x1_d'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 141
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/x1_p'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 142
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/y'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 143
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/y0'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 144
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/y0_d'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 145
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/y0_p'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 146
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/y1'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 147
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/y1_d'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 148
+# ** Error: (vish-4014) No objects found matching '/DE1_SoC_tb/uut/y1_p'.
+# Executing ONERROR command at macro ./DE1_SoC_tb.do line 149
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : ./DE1_SoC_tb.sv(73)
+#    Time: 1202500 ns  Iteration: 0  Instance: /DE1_SoC_tb
+# Break in Module DE1_SoC_tb at ./DE1_SoC_tb.sv line 73
+add wave -position end sim:/DE1_SoC_tb/dut/blackjack/*
+add wave -position end sim:/DE1_SoC_tb/dut/p_drawer/*
+add wave -position end sim:/DE1_SoC_tb/dut/d_drawer/*
+add wave -position 40 sim:/DE1_SoC_tb/dut/lines/*
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/joeyk/Documents/EE371/Lab6/DE1_SoC_tb.do
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:28 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 16:16:28 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:28 on Jun 10,2025
+# vlog -reportprogress 300 ./blackjack_score.sv 
+# -- Compiling module blackjack_score
+# 
+# Top level modules:
+# 	blackjack_score
+# End time: 16:16:28 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:28 on Jun 10,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 16:16:28 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:28 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_control.sv 
+# -- Compiling module deck_shuffler_control
+# 
+# Top level modules:
+# 	deck_shuffler_control
+# End time: 16:16:28 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:28 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_datapath.sv 
+# -- Compiling module deck_shuffler_datapath
+# 
+# Top level modules:
+# 	deck_shuffler_datapath
+# End time: 16:16:28 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:28 on Jun 10,2025
+# vlog -reportprogress 300 ./game.sv 
+# -- Compiling module game
+# 
+# Top level modules:
+# 	game
+# End time: 16:16:28 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:28 on Jun 10,2025
+# vlog -reportprogress 300 ./game_control.sv 
+# -- Compiling module game_control
+# 
+# Top level modules:
+# 	game_control
+# End time: 16:16:28 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:28 on Jun 10,2025
+# vlog -reportprogress 300 ./game_datapath.sv 
+# -- Compiling module game_datapath
+# 
+# Top level modules:
+# 	game_datapath
+# End time: 16:16:28 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:28 on Jun 10,2025
+# vlog -reportprogress 300 ./hand_drawer.sv 
+# -- Compiling module hand_drawer
+# 
+# Top level modules:
+# 	hand_drawer
+# End time: 16:16:29 on Jun 10,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:29 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 16:16:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:29 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 16:16:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:29 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 16:16:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:29 on Jun 10,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 16:16:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:29 on Jun 10,2025
+# vlog -reportprogress 300 ./game_tb.sv 
+# -- Compiling module game_tb
+# 
+# Top level modules:
+# 	game_tb
+# End time: 16:16:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:29 on Jun 10,2025
+# vlog -reportprogress 300 ./seg7.sv 
+# -- Compiling module seg7
+# 
+# Top level modules:
+# 	seg7
+# End time: 16:16:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:16:29 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC_tb.sv 
+# -- Compiling module DE1_SoC_tb
+# 
+# Top level modules:
+# 	DE1_SoC_tb
+# End time: 16:16:29 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 16:16:30 on Jun 10,2025, Elapsed time: 0:02:44
+# Errors: 387, Warnings: 8
+# vsim -voptargs=""+acc"" -t 1ps -lib work DE1_SoC_tb 
+# Start time: 16:16:30 on Jun 10,2025
+# Loading sv_std.std
+# Loading work.DE1_SoC_tb
+# Loading work.DE1_SoC
+# Loading work.VGA_framebuffer
+# Loading work.clock_divider
+# Loading work.line_drawer_save
+# Loading work.line_drawer_datapath
+# Loading work.line_drawer_control
+# Loading work.game
+# Loading work.game_control
+# Loading work.game_datapath
+# Loading work.blackjack_score
+# Loading work.deck_shuffler_datapath
+# Loading work.deck_shuffler_control
+# Loading work.hand_drawer
+# Loading work.seg7
+# ** Warning: (vsim-3015) ./game_datapath.sv(69): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/blackjack/data/score_keeper_p File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./game_datapath.sv(73): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/blackjack/data/score_keeper_d File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(175): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex5 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(176): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex4 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(177): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex3 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(178): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex2 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(179): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex1 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(180): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex0 File: ./seg7.sv
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : ./DE1_SoC_tb.sv(73)
+#    Time: 1202500 ns  Iteration: 0  Instance: /DE1_SoC_tb
+# Break in Module DE1_SoC_tb at ./DE1_SoC_tb.sv line 73
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:36 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 16:22:36 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:36 on Jun 10,2025
+# vlog -reportprogress 300 ./blackjack_score.sv 
+# -- Compiling module blackjack_score
+# 
+# Top level modules:
+# 	blackjack_score
+# End time: 16:22:36 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:36 on Jun 10,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 16:22:36 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:36 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_control.sv 
+# -- Compiling module deck_shuffler_control
+# 
+# Top level modules:
+# 	deck_shuffler_control
+# End time: 16:22:36 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./deck_shuffler_datapath.sv 
+# -- Compiling module deck_shuffler_datapath
+# 
+# Top level modules:
+# 	deck_shuffler_datapath
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./game.sv 
+# -- Compiling module game
+# 
+# Top level modules:
+# 	game
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./game_control.sv 
+# -- Compiling module game_control
+# 
+# Top level modules:
+# 	game_control
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./game_datapath.sv 
+# -- Compiling module game_datapath
+# 
+# Top level modules:
+# 	game_datapath
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./hand_drawer.sv 
+# -- Compiling module hand_drawer
+# 
+# Top level modules:
+# 	hand_drawer
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./game_tb.sv 
+# -- Compiling module game_tb
+# 
+# Top level modules:
+# 	game_tb
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./seg7.sv 
+# -- Compiling module seg7
+# 
+# Top level modules:
+# 	seg7
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:22:37 on Jun 10,2025
+# vlog -reportprogress 300 ./DE1_SoC_tb.sv 
+# -- Compiling module DE1_SoC_tb
+# 
+# Top level modules:
+# 	DE1_SoC_tb
+# End time: 16:22:37 on Jun 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 16:22:38 on Jun 10,2025, Elapsed time: 0:06:08
+# Errors: 0, Warnings: 8
+# vsim -voptargs=""+acc"" -t 1ps -lib work DE1_SoC_tb 
+# Start time: 16:22:38 on Jun 10,2025
+# Loading sv_std.std
+# Loading work.DE1_SoC_tb
+# Loading work.DE1_SoC
+# Loading work.VGA_framebuffer
+# Loading work.clock_divider
+# Loading work.line_drawer_save
+# Loading work.line_drawer_datapath
+# Loading work.line_drawer_control
+# Loading work.game
+# Loading work.game_control
+# Loading work.game_datapath
+# Loading work.blackjack_score
+# Loading work.deck_shuffler_datapath
+# Loading work.deck_shuffler_control
+# Loading work.hand_drawer
+# Loading work.seg7
+# ** Warning: (vsim-3015) ./game_datapath.sv(69): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/blackjack/data/score_keeper_p File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./game_datapath.sv(73): [PCDPC] - Port size (6) does not match connection size (5) for port 'total_score'. The port definition is at: ./blackjack_score.sv(7).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/blackjack/data/score_keeper_d File: ./blackjack_score.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(175): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex5 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(176): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex4 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(177): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex3 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(178): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex2 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(179): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex1 File: ./seg7.sv
+# ** Warning: (vsim-3015) ./DE1_SoC.sv(180): [PCDPC] - Port size (4) does not match connection size (5) for port 'hex'. The port definition is at: ./seg7.sv(10).
+#    Time: 0 ps  Iteration: 0  Instance: /DE1_SoC_tb/dut/hex0 File: ./seg7.sv
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : ./DE1_SoC_tb.sv(75)
+#    Time: 281290 ns  Iteration: 1  Instance: /DE1_SoC_tb
+# Break in Module DE1_SoC_tb at ./DE1_SoC_tb.sv line 75
+# End time: 17:01:34 on Jun 10,2025, Elapsed time: 0:38:56
+# Errors: 0, Warnings: 8

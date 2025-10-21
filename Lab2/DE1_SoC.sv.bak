@@ -1,0 +1,33 @@
+module DE1_SoC (CLOCK_50, HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, LEDR, SW, KEY);
+
+	input  logic		 CLOCK_50;	// 50MHz clock
+	output logic [6:0] HEX0, HEX1, HEX2, HEX3, HEX4, HEX5;	// active low
+	output logic [9:0] LEDR;
+	input logic [9:0] SW;
+	input logic [3:0] KEY;
+	logic [3:0] tens, ones;       // Decimal digits (0–3 and 0–9)
+	input logic [2:0] out;
+	
+		
+	task2 memory_module(.address(SW[8:4]), .clock(KEY[0]), .data(SW[3:1]), .wren(SW[0]), .q(out));
+
+	always_comb begin
+		 tens = SW[8:4] / 10;
+		 ones = SW[8:4] % 10;
+	end
+
+	seg7 display0(.hex({1'b0, out}), .leds(HEX[0]))
+
+	seg7 display4(.hex(ones), .leds(HEX[4]))
+
+	seg7 display5(.hex(tens), .leds(HEX[5]))
+
+	seg7 display1(.hex(SW[3:1]), .leds(HEX[1]))
+	
+always_comb begin
+
+
+
+end
+
+endmodule  // DE1_SoC

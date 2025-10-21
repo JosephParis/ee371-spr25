@@ -1,0 +1,39 @@
+module blackjack_score (
+    input logic clk,
+    input logic reset,
+    input logic add_card,             // Pulse to add card
+    input logic [3:0] card_value,     // 2-10 or 11 for ace
+    output logic [6:0] score,         // Max score is 21, 6 bits OK
+    output logic bust                 // 1 if score > 21
+);
+
+  logic [6:0] total_score;
+  logic [3:0] ace_count;
+
+  always_ff @(posedge clk or posedge rst) begin
+    if (reset) begin
+      total_score <= 0;
+      ace_count <= 0;
+      bust <= 0;
+    end else if (add_card) begin
+      // Add value
+      total_score <= total_score + card_value;
+
+      // Track ace if this card is an ace (value 11)
+      if (card_value == 11)
+        ace_count <= ace_count + 1;
+
+      // Adjust for ace(s) if score is over 21
+      if (total_score + card_value > 21 && ace_count > 0) begin
+        total_score <= total_score + card_value - 10;
+        ace_count <= ace_count - 1;
+      end
+// Bust check (after ace adjustment)
+      bust <= (total_score + card_value > 21 && ace_count == 0);
+    end
+  end
+
+  // Update output
+  assign score = total_score;
+
+endmodule

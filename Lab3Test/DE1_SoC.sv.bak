@@ -1,0 +1,33 @@
+module topLevel (CLOCK_50, CLOCK2_50, KEY, FPGA_I2C_SCLK, FPGA_I2C_SDAT, AUD_XCK, 
+		        AUD_DACLRCK, AUD_ADCLRCK, AUD_BCLK, AUD_ADCDAT, AUD_DACDAT, SW);
+	input CLOCK_50, CLOCK2_50;
+	input [0:0] KEY;
+	input [9:9] SW;
+	// I2C Audio/Video config interface
+	output FPGA_I2C_SCLK;
+	inout FPGA_I2C_SDAT;
+	// Audio CODEC
+	output AUD_XCK;
+	input AUD_DACLRCK, AUD_ADCLRCK, AUD_BCLK;
+	input AUD_ADCDAT;
+	output AUD_DACDAT;
+				
+	part1 p1(.CLOCK_50, .CLOCK2_50, .KEY, .FPGA_I2C_SCLK, .FPGA_I2C_SDAT, .AUD_XCK, 
+		        .AUD_DACLRCK, .AUD_ADCLRCK, .AUD_BCLK, .AUD_ADCDAT, .AUD_DACDAT);				
+	part2 p2(.CLOCK_50, .CLOCK2_50, .KEY, .FPGA_I2C_SCLK, .FPGA_I2C_SDAT, .AUD_XCK, 
+		        .AUD_DACLRCK, .AUD_ADCLRCK, .AUD_BCLK, .AUD_ADCDAT, .AUD_DACDAT);			  
+				  	  
+    always @(posedge clk) begin
+        if (reset) begin
+            count <= 0;
+        end else if (count == 19'd47999 & inc) begin
+            count <= 0;
+        end else if (inc) begin
+            count <= count + 1;
+        end
+		  else begin
+				count <= count;
+		  end
+    end
+
+endmodule

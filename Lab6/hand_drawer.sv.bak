@@ -1,0 +1,85 @@
+module hand_drawer(
+	input logic clk, reset, line_done,
+	input logic [5:0] hand [0:4],
+	output  logic [10:0] x0, y0, x1, y1
+); 
+	logic       valid_card;
+
+	assign valid_card = (hand[0] != 0);
+	
+	logic [3:0] line_index, card_index, border_index;
+	
+	logic card_done, border_done;
+	
+	parameter START_X = 60;
+	parameter START_Y_DEALER = 60;
+	parameter START_Y_PLAYER = 320;
+	
+	enum {draw_card, draw_border} state;
+	
+	always_ff @(posedge clk) begin
+			  if (reset) begin
+					card_index <= 0;
+					line_index <= 0;
+					state <= draw_card;
+			  end else if (line_done) begin
+					if (state == draw_card && card_done) begin
+						 state <= draw_border;
+						 line_index <= 0;
+					end else if (state == draw_border && border_done) begin
+						 state <= draw_card;
+						 card_index <= card_index + 1;
+						 line_index <= 0;
+					end else begin
+						 line_index <= line_index + 1;
+					end
+			  end
+		 end
+
+	always_comb begin
+		card_done = 0;
+		border_done = 0;
+		// max of 5 lines per card num
+	  case (p_hand[card_index])
+
+		 6'd1:  begin
+			case(line_index)
+				4'd0: begin x1 = CENTER_X + 50;  y1 = CENTER_Y; end
+				4'd1: begin x1 = CENTER_X + 50;  y1 = CENTER_Y; end
+				4'd2: begin x1 = CENTER_X + 50;  y1 = CENTER_Y; card_done = 1;end
+			endcase
+		 end
+		 6'd2:
+		 6'd3:
+		 6'd4:
+		 6'd5:
+		 6'd6:
+		 6'd7:
+		 6'd8:
+		 6'd9:
+		 6'd10:
+		 6'd11:
+		 6'd12:
+		 6'd13:
+		 default: begin
+			pixel_color = 12'h000; // background or blank card
+			valid_card = 1'b0;
+		 end
+		 
+		if (valid_card && card_done && line_done) begin
+		 // shared logic that applies to all valid cards
+		 // e.g., draw card border, mark active card, etc.
+			 case(line_index)
+				4'd0: begin x1 = CENTER_X + 50;  y1 = CENTER_Y; end
+				4'd1: begin x1 = CENTER_X + 50;  y1 = CENTER_Y; end
+				4'd2: begin x1 = CENTER_X + 50;  y1 = CENTER_Y; border_done = 1;end
+			endcase
+		end
+	  endcase
+
+
+	end
+
+
+
+endmodule

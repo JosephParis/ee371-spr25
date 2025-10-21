@@ -1,0 +1,11 @@
+// 
+//
+module parking_lot (clock, divided_clocks);
+  input  logic        clock;
+  output logic [31:0] divided_clocks = 0;
+
+  always_ff @(posedge clock) begin
+    divided_clocks <= divided_clocks + 1;
+  end
+
+endmodule  // parking_lot

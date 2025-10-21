@@ -1,0 +1,17 @@
+module FIR  #(N=16)
+(clk, reset, data_in, data_out);
+	input clk, reset;
+	input [23:0] data_in;
+	output [23:0] data_out;
+	
+	logic [23:0] data_divided, data_buffed;
+
+	logic empty, full;
+	logic [3:0] size;
+	
+
+	fifo buffer#(parameter N=N)(.clk, .reset, .rd(full), .wr(1'b1), .empty, .full, .w_data(data_divided), .r_data(data_buffed))
+	assign data_divided = full ? {{N{data_in[23-1]}}, data_in[23-1:N]} : ;//add later;
+
+
+endmodule

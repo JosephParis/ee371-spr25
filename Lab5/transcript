@@ -1,0 +1,268 @@
+# Reading C:/intelFPGA_lite/17.0/modelsim_ase/tcl/vsim/pref.tcl
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:40:56 on Jun 06,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 11:40:56 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:40:56 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 11:40:56 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:40:56 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 11:40:56 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:40:56 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 11:40:56 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:40:57 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_tb.sv 
+# -- Compiling module line_drawer_tb
+# 
+# Top level modules:
+# 	line_drawer_tb
+# End time: 11:40:57 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:40:57 on Jun 06,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 11:40:57 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:40:57 on Jun 06,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 11:40:57 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work line_drawer_tb 
+# Start time: 11:41:00 on Jun 06,2025
+# Loading sv_std.std
+# Loading work.line_drawer_tb
+# Loading work.line_drawer_save
+# Loading work.line_drawer_datapath
+# Loading work.line_drawer_control
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : ./line_drawer_tb.sv(76)
+#    Time: 44090 ns  Iteration: 1  Instance: /line_drawer_tb
+# Break in Module line_drawer_tb at ./line_drawer_tb.sv line 76
+add wave -position insertpoint  \
+sim:/line_drawer_tb/dut/clk \
+sim:/line_drawer_tb/dut/done \
+sim:/line_drawer_tb/dut/draw \
+sim:/line_drawer_tb/dut/flip_axes \
+sim:/line_drawer_tb/dut/is_steep \
+sim:/line_drawer_tb/dut/load_points \
+sim:/line_drawer_tb/dut/load_regs \
+sim:/line_drawer_tb/dut/ready \
+sim:/line_drawer_tb/dut/reset \
+sim:/line_drawer_tb/dut/start \
+sim:/line_drawer_tb/dut/swap_points \
+sim:/line_drawer_tb/dut/update \
+sim:/line_drawer_tb/dut/x \
+sim:/line_drawer_tb/dut/x0 \
+sim:/line_drawer_tb/dut/x0_gt_x1 \
+sim:/line_drawer_tb/dut/x1 \
+sim:/line_drawer_tb/dut/xstart_eq_xend \
+sim:/line_drawer_tb/dut/y \
+sim:/line_drawer_tb/dut/y0 \
+sim:/line_drawer_tb/dut/y1
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/joeyk/Documents/EE371/Lab5/line_drawer_tb.do
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:48:04 on Jun 06,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 11:48:04 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:48:05 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 11:48:05 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:48:05 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 11:48:05 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:48:05 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 11:48:05 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:48:05 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_tb.sv 
+# -- Compiling module line_drawer_tb
+# 
+# Top level modules:
+# 	line_drawer_tb
+# End time: 11:48:05 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:48:05 on Jun 06,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 11:48:05 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:48:05 on Jun 06,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 11:48:05 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 11:48:06 on Jun 06,2025, Elapsed time: 0:07:06
+# Errors: 0, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work line_drawer_tb 
+# Start time: 11:48:06 on Jun 06,2025
+# Loading sv_std.std
+# Loading work.line_drawer_tb
+# Loading work.line_drawer_save
+# Loading work.line_drawer_datapath
+# Loading work.line_drawer_control
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : ./line_drawer_tb.sv(76)
+#    Time: 44090 ns  Iteration: 1  Instance: /line_drawer_tb
+# Break in Module line_drawer_tb at ./line_drawer_tb.sv line 76
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:21:06 on Jun 06,2025
+# vlog -reportprogress 300 ./DE1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 12:21:06 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:21:06 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_control.sv 
+# -- Compiling module line_drawer_control
+# 
+# Top level modules:
+# 	line_drawer_control
+# End time: 12:21:07 on Jun 06,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:21:07 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_datapath.sv 
+# -- Compiling module line_drawer_datapath
+# 
+# Top level modules:
+# 	line_drawer_datapath
+# End time: 12:21:07 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:21:07 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_save.sv 
+# -- Compiling module line_drawer_save
+# 
+# Top level modules:
+# 	line_drawer_save
+# End time: 12:21:07 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:21:07 on Jun 06,2025
+# vlog -reportprogress 300 ./line_drawer_tb.sv 
+# -- Compiling module line_drawer_tb
+# 
+# Top level modules:
+# 	line_drawer_tb
+# End time: 12:21:07 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:21:07 on Jun 06,2025
+# vlog -reportprogress 300 ./VGA_framebuffer.sv 
+# -- Compiling module VGA_framebuffer
+# 
+# Top level modules:
+# 	VGA_framebuffer
+# End time: 12:21:07 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:21:07 on Jun 06,2025
+# vlog -reportprogress 300 ./clock_divider.sv 
+# -- Compiling module clock_divider
+# 
+# Top level modules:
+# 	clock_divider
+# End time: 12:21:07 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:21:08 on Jun 06,2025, Elapsed time: 0:33:02
+# Errors: 0, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work line_drawer_tb 
+# Start time: 12:21:08 on Jun 06,2025
+# Loading sv_std.std
+# Loading work.line_drawer_tb
+# Loading work.line_drawer_save
+# Loading work.line_drawer_datapath
+# Loading work.line_drawer_control
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : ./line_drawer_tb.sv(76)
+#    Time: 87930 ns  Iteration: 1  Instance: /line_drawer_tb
+# Break in Module line_drawer_tb at ./line_drawer_tb.sv line 76
+# WARNING: No extended dataflow license exists
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# End time: 15:18:21 on Jun 06,2025, Elapsed time: 2:57:13
+# Errors: 4, Warnings: 1

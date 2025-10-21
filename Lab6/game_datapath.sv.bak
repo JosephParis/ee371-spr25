@@ -1,0 +1,44 @@
+module game_datapath (){
+	input logic  clk,
+	output logic stand, p_hit, d_lt_17, p_lt_21, 
+	input logic load_regs, bust, deal_player, d_hit, 
+	input logic p_score, d_score, 
+};
+	
+	// score 10 A 11 21
+	// sum_wo_aces num_aces 
+	// 12 4 8 9 
+	// score_calc(card1, card2, card3, card4...card11)
+	// [3:0] 
+	
+	
+	enum {s_idle, s_player, s_done, s_compute, s_dealer} ps, ns;
+	
+	assign ready = ps == s_idle;
+	assign done = ps == s_done; 
+	assign load_regs = (ps == s_idle) & start;
+	assign bust = (ps == s_player) & ~p_lt_21;
+	assign deal_player = (ps == s_player) & p_lt_21 & ~stand & p_hit;
+	assign d_hit = (ps == s_dealer) & d_lt_17;
+	
+	
+	
+	always_ff @(posedge clk) begin
+		if(reset) begin
+			ps <= s_idle;
+		end else begin
+			ps <= ns;
+		end
+	end
+	
+	always_comb begin
+		case(ps) 
+			s_idle: ns = start ? s_player : s_idle;
+			s_player: ns = ~p_lt_21 ? s_compute : (stand ? s_dealer : s_player);
+			s_dealer: ns = d_lt_17 ? s_dealer : s_compute;
+			s_compute: ns = s_done;
+			s_done: ns = start ? s_done : s_idle;
+		endcase
+	end
+	
+endmodule  // DE1_SoC

@@ -1,0 +1,112 @@
+// Module: deck_shuffler
+// Description: Synthesizable SystemVerilog module to
+//              initialize, shuffle, and deal cards
+//              for a blackjack game.
+
+module deck_shuffler_datapath (
+  input logic clk,
+  input logic reset,
+  input logic shuffle_start,
+  input logic deal_enable,
+  output logic shuffle_done,
+  output logic [5:0] dealt_card
+);
+
+  // Deck and State Machine
+
+  typedef enum logic [1:0] {
+    IDLE, INIT, SHUFFLE, DONE
+  } state_t;
+
+
+  state_t state;
+// 6 bits 64 values 52 12
+  logic [5:0] deck [0:51];       // 6-bit cards (value + suit)
+  logic [5:0] i;                 // index for Fisher-Yates
+  logic [5:0] j;                 // random index
+  logic [5:0] prng_out;         // LFSR output
+  logic [5:0] deal_ptr;         // pointer to next card
+
+  // PRNG (LFSR-based, 6-bit)
+
+  
+  logic [5:0] lfsr;
+  
+  enum {s_idle, s_init, s_shuffle, s_done} ps, ns;
+
+  always_ff @(posedge clk) begin
+    if (reset)
+      lfsr <= 6'b1;
+    else
+      lfsr <= {lfsr[4:0], ~(lfsr[5] ^ lfsr[4])};
+  end
+
+  assign prng_out = lfsr;
+
+	always_ff @(posedge clk) begin
+		if(reset) begin
+			ps <= s_idle;
+		end else 
+			ps <= ns;
+		end
+	end
+
+  // FSM Logic
+  always_ff @(posedge clk) begin
+    if (reset) begin
+      state <= IDLE;
+      shuffle_done <= 0;
+      i <= 6'd51;
+      deal_ptr <= 0;
+    end else begin
+      case (state)
+        IDLE: begin
+          if (shuffle_start) begin
+            i <= 6'd51;
+            deal_ptr <= 0;
+            shuffle_done <= 0;
+            state <= INIT;
+          end
+        end
+
+        INIT: begin
+          for (int k = 0; k < 52; k++)
+            deck[k] <= k;  // Ordered deck
+          state <= SHUFFLE;
+        end
+
+        SHUFFLE: begin
+          j = prng_out % (i + 1);
+
+          // Swap deck[i] and deck[j]
+          logic [5:0] temp;
+          temp = deck[i];
+          deck[i] <= deck[j];
+          deck[j] <= temp;
+
+          if (i == 0) begin
+            shuffle_done <= 1;
+            state <= DONE;
+          end else begin
+            i <= i - 1;
+          end
+        end
+
+        DONE: begin
+          // Wait for reset
+        end
+      endcase
+    end
+  end
+  
+  // Deal Logic
+  assign dealt_card = deck[deal_ptr];
+
+  always_ff @(posedge clk) begin
+    if (reset)
+      deal_ptr <= 0;
+    else if (deal_enable && deal_ptr < 52)
+      deal_ptr <= deal_ptr + 1;
+  end
+
+endmodule

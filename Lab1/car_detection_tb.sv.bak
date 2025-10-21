@@ -1,0 +1,8 @@
+// 
+// 
+module car_detection_tb (clock, reset, outer, inner, enter, exit);
+	logic clock, reset, outer, inner;
+	logic enter, exit;
+  
+
+endmodule  // car_detection

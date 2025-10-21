@@ -1,0 +1,804 @@
+# Reading C:/intelFPGA_lite/17.0/modelsim_ase/tcl/vsim/pref.tcl
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:13 on Apr 18,2025
+# vlog -reportprogress 300 task1.sv 
+# -- Compiling module task1
+# 
+# Top level modules:
+# 	task1
+# End time: 11:51:13 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:13 on Apr 18,2025
+# vlog -reportprogress 300 task1_tb.sv 
+# -- Compiling module task1_tb
+# 
+# Top level modules:
+# 	task1_tb
+# End time: 11:51:13 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:13 on Apr 18,2025
+# vlog -reportprogress 300 task2.sv 
+# -- Compiling module task2
+# 
+# Top level modules:
+# 	task2
+# End time: 11:51:13 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:13 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3.v 
+# -- Compiling module ram32x3
+# 
+# Top level modules:
+# 	ram32x3
+# End time: 11:51:13 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:13 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3port2.v 
+# -- Compiling module ram32x3port2
+# 
+# Top level modules:
+# 	ram32x3port2
+# End time: 11:51:13 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:13 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3.mif 
+# ** Error: (vlog-13036) ram32x3.mif(1): near "--": Operator only allowed in SystemVerilog.
+# ** Error: (vlog-13069) ram32x3.mif(1): near "--": syntax error, unexpected --, expecting class.
+# End time: 11:51:13 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/intelFPGA_lite/17.0/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./runlab.do line 12
+# C:/intelFPGA_lite/17.0/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog "ram32x3.mif""
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:33 on Apr 18,2025
+# vlog -reportprogress 300 task1.sv 
+# -- Compiling module task1
+# 
+# Top level modules:
+# 	task1
+# End time: 11:51:33 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:33 on Apr 18,2025
+# vlog -reportprogress 300 task1_tb.sv 
+# -- Compiling module task1_tb
+# 
+# Top level modules:
+# 	task1_tb
+# End time: 11:51:33 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:33 on Apr 18,2025
+# vlog -reportprogress 300 task2.sv 
+# -- Compiling module task2
+# 
+# Top level modules:
+# 	task2
+# End time: 11:51:33 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:33 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3.v 
+# -- Compiling module ram32x3
+# 
+# Top level modules:
+# 	ram32x3
+# End time: 11:51:33 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:33 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3port2.v 
+# -- Compiling module ram32x3port2
+# 
+# Top level modules:
+# 	ram32x3port2
+# End time: 11:51:33 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:33 on Apr 18,2025
+# vlog -reportprogress 300 De1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 11:51:33 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:33 on Apr 18,2025
+# vlog -reportprogress 300 task3_tb.sv 
+# -- Compiling module task3_tb
+# ** Error: task3_tb.sv(20): (vlog-2730) Undefined variable: 'clk'.
+# End time: 11:51:34 on Apr 18,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# ** Error: C:/intelFPGA_lite/17.0/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./runlab.do line 13
+# C:/intelFPGA_lite/17.0/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog "task3_tb.sv""
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:57 on Apr 18,2025
+# vlog -reportprogress 300 task1.sv 
+# -- Compiling module task1
+# 
+# Top level modules:
+# 	task1
+# End time: 11:51:57 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:57 on Apr 18,2025
+# vlog -reportprogress 300 task1_tb.sv 
+# -- Compiling module task1_tb
+# 
+# Top level modules:
+# 	task1_tb
+# End time: 11:51:57 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:57 on Apr 18,2025
+# vlog -reportprogress 300 task2.sv 
+# -- Compiling module task2
+# 
+# Top level modules:
+# 	task2
+# End time: 11:51:57 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:57 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3.v 
+# -- Compiling module ram32x3
+# 
+# Top level modules:
+# 	ram32x3
+# End time: 11:51:57 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:57 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3port2.v 
+# -- Compiling module ram32x3port2
+# 
+# Top level modules:
+# 	ram32x3port2
+# End time: 11:51:57 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:57 on Apr 18,2025
+# vlog -reportprogress 300 De1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 11:51:57 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:57 on Apr 18,2025
+# vlog -reportprogress 300 task3_tb.sv 
+# -- Compiling module task3_tb
+# 
+# Top level modules:
+# 	task3_tb
+# End time: 11:51:58 on Apr 18,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:51:58 on Apr 18,2025
+# vlog -reportprogress 300 task3.sv 
+# -- Compiling module task3
+# 
+# Top level modules:
+# 	task3
+# End time: 11:51:58 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work task3_tb -Lf altera_mf_ver 
+# Start time: 11:52:01 on Apr 18,2025
+# Loading sv_std.std
+# Loading work.task3_tb
+# Loading work.task3
+# Loading work.ram32x3port2
+# Loading altera_mf_ver.altsyncram
+# Loading altera_mf_ver.altsyncram_body
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION
+# ** Error: Cannot open macro file: task3_tb.do
+# Error in macro ./runlab.do line 24
+# Cannot open macro file: task3_tb.do
+#     while executing
+# "do task3_tb.do"
+add wave -position end  sim:/task3_tb/clock
+add wave -position end  sim:/task3_tb/wren
+add wave -position end  sim:/task3_tb/rdaddress
+add wave -position end  sim:/task3_tb/data
+add wave -position 3  sim:/task3_tb/wraddress
+add wave -position end  sim:/task3_tb/q
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/joeyk/Documents/EE371/Lab2/task3_tb.do
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:57:27 on Apr 18,2025
+# vlog -reportprogress 300 task1.sv 
+# -- Compiling module task1
+# 
+# Top level modules:
+# 	task1
+# End time: 11:57:27 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:57:27 on Apr 18,2025
+# vlog -reportprogress 300 task1_tb.sv 
+# -- Compiling module task1_tb
+# 
+# Top level modules:
+# 	task1_tb
+# End time: 11:57:27 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:57:27 on Apr 18,2025
+# vlog -reportprogress 300 task2.sv 
+# -- Compiling module task2
+# 
+# Top level modules:
+# 	task2
+# End time: 11:57:27 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:57:27 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3.v 
+# -- Compiling module ram32x3
+# 
+# Top level modules:
+# 	ram32x3
+# End time: 11:57:27 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:57:28 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3port2.v 
+# -- Compiling module ram32x3port2
+# 
+# Top level modules:
+# 	ram32x3port2
+# End time: 11:57:28 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:57:28 on Apr 18,2025
+# vlog -reportprogress 300 De1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 11:57:28 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:57:28 on Apr 18,2025
+# vlog -reportprogress 300 task3_tb.sv 
+# -- Compiling module task3_tb
+# 
+# Top level modules:
+# 	task3_tb
+# End time: 11:57:28 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:57:28 on Apr 18,2025
+# vlog -reportprogress 300 task3.sv 
+# -- Compiling module task3
+# 
+# Top level modules:
+# 	task3
+# End time: 11:57:28 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 11:57:29 on Apr 18,2025, Elapsed time: 0:05:28
+# Errors: 3, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work task3_tb -Lf altera_mf_ver 
+# Start time: 11:57:29 on Apr 18,2025
+# Loading sv_std.std
+# Loading work.task3_tb
+# Loading work.task3
+# Loading work.ram32x3port2
+# Loading altera_mf_ver.altsyncram
+# Loading altera_mf_ver.altsyncram_body
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : task3_tb.sv(25)
+#    Time: 4050 ps  Iteration: 1  Instance: /task3_tb
+# Break in Module task3_tb at task3_tb.sv line 25
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:06:42 on Apr 18,2025
+# vlog -reportprogress 300 task1.sv 
+# -- Compiling module task1
+# 
+# Top level modules:
+# 	task1
+# End time: 12:06:42 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:06:42 on Apr 18,2025
+# vlog -reportprogress 300 task1_tb.sv 
+# -- Compiling module task1_tb
+# 
+# Top level modules:
+# 	task1_tb
+# End time: 12:06:42 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:06:42 on Apr 18,2025
+# vlog -reportprogress 300 task2.sv 
+# -- Compiling module task2
+# 
+# Top level modules:
+# 	task2
+# End time: 12:06:42 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:06:42 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3.v 
+# -- Compiling module ram32x3
+# 
+# Top level modules:
+# 	ram32x3
+# End time: 12:06:42 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:06:42 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3port2.v 
+# -- Compiling module ram32x3port2
+# 
+# Top level modules:
+# 	ram32x3port2
+# End time: 12:06:42 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:06:43 on Apr 18,2025
+# vlog -reportprogress 300 De1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 12:06:43 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:06:43 on Apr 18,2025
+# vlog -reportprogress 300 task3_tb.sv 
+# -- Compiling module task3_tb
+# 
+# Top level modules:
+# 	task3_tb
+# End time: 12:06:43 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:06:43 on Apr 18,2025
+# vlog -reportprogress 300 task3.sv 
+# -- Compiling module task3
+# 
+# Top level modules:
+# 	task3
+# End time: 12:06:43 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:06:44 on Apr 18,2025, Elapsed time: 0:09:15
+# Errors: 0, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work task3_tb -Lf altera_mf_ver 
+# Start time: 12:06:46 on Apr 18,2025
+# Loading sv_std.std
+# Loading work.task3_tb
+# Loading work.task3
+# Loading work.ram32x3port2
+# Loading altera_mf_ver.altsyncram
+# Loading altera_mf_ver.altsyncram_body
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : task3_tb.sv(26)
+#    Time: 4350 ps  Iteration: 1  Instance: /task3_tb
+# Break in Module task3_tb at task3_tb.sv line 26
+do runlab
+# Cannot open macro file: runlab
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:00 on Apr 18,2025
+# vlog -reportprogress 300 task1.sv 
+# -- Compiling module task1
+# 
+# Top level modules:
+# 	task1
+# End time: 12:11:00 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:00 on Apr 18,2025
+# vlog -reportprogress 300 task1_tb.sv 
+# -- Compiling module task1_tb
+# 
+# Top level modules:
+# 	task1_tb
+# End time: 12:11:00 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:00 on Apr 18,2025
+# vlog -reportprogress 300 task2.sv 
+# -- Compiling module task2
+# 
+# Top level modules:
+# 	task2
+# End time: 12:11:00 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:00 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3.v 
+# -- Compiling module ram32x3
+# 
+# Top level modules:
+# 	ram32x3
+# End time: 12:11:00 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:00 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3port2.v 
+# -- Compiling module ram32x3port2
+# 
+# Top level modules:
+# 	ram32x3port2
+# End time: 12:11:00 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:00 on Apr 18,2025
+# vlog -reportprogress 300 De1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 12:11:00 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:00 on Apr 18,2025
+# vlog -reportprogress 300 task3_tb.sv 
+# -- Compiling module task3_tb
+# 
+# Top level modules:
+# 	task3_tb
+# End time: 12:11:01 on Apr 18,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:01 on Apr 18,2025
+# vlog -reportprogress 300 task3.sv 
+# -- Compiling module task3
+# 
+# Top level modules:
+# 	task3
+# End time: 12:11:01 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:11:02 on Apr 18,2025, Elapsed time: 0:04:16
+# Errors: 1, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work task3_tb -Lf altera_mf_ver 
+# Start time: 12:11:02 on Apr 18,2025
+# Loading sv_std.std
+# Loading work.task3_tb
+# Loading work.task3
+# Loading work.ram32x3port2
+# Loading altera_mf_ver.altsyncram
+# Loading altera_mf_ver.altsyncram_body
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : task3_tb.sv(26)
+#    Time: 4350 ps  Iteration: 1  Instance: /task3_tb
+# Break in Module task3_tb at task3_tb.sv line 26
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:36 on Apr 18,2025
+# vlog -reportprogress 300 task1.sv 
+# -- Compiling module task1
+# 
+# Top level modules:
+# 	task1
+# End time: 12:11:36 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:36 on Apr 18,2025
+# vlog -reportprogress 300 task1_tb.sv 
+# -- Compiling module task1_tb
+# 
+# Top level modules:
+# 	task1_tb
+# End time: 12:11:36 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:36 on Apr 18,2025
+# vlog -reportprogress 300 task2_tb.sv 
+# -- Compiling module task2_tb
+# 
+# Top level modules:
+# 	task2_tb
+# End time: 12:11:36 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:36 on Apr 18,2025
+# vlog -reportprogress 300 task2.sv 
+# -- Compiling module task2
+# 
+# Top level modules:
+# 	task2
+# End time: 12:11:36 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:36 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3.v 
+# -- Compiling module ram32x3
+# 
+# Top level modules:
+# 	ram32x3
+# End time: 12:11:36 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:36 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3port2.v 
+# -- Compiling module ram32x3port2
+# 
+# Top level modules:
+# 	ram32x3port2
+# End time: 12:11:36 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:36 on Apr 18,2025
+# vlog -reportprogress 300 De1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 12:11:37 on Apr 18,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:37 on Apr 18,2025
+# vlog -reportprogress 300 task3_tb.sv 
+# -- Compiling module task3_tb
+# 
+# Top level modules:
+# 	task3_tb
+# End time: 12:11:37 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:11:37 on Apr 18,2025
+# vlog -reportprogress 300 task3.sv 
+# -- Compiling module task3
+# 
+# Top level modules:
+# 	task3
+# End time: 12:11:37 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:11:38 on Apr 18,2025, Elapsed time: 0:00:36
+# Errors: 0, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work task1_tb -Lf altera_mf_ver 
+# Start time: 12:11:38 on Apr 18,2025
+# Loading sv_std.std
+# Loading work.task1_tb
+# Loading work.task1
+# Loading work.ram32x3
+# Loading altera_mf_ver.altsyncram
+# Loading altera_mf_ver.altsyncram_body
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : task1_tb.sv(22)
+#    Time: 850 ps  Iteration: 1  Instance: /task1_tb
+# Break in Module task1_tb at task1_tb.sv line 22
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/joeyk/Documents/EE371/Lab2/task1_tb.do
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/joeyk/Documents/EE371/Lab2/task1_tb.do
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:04 on Apr 18,2025
+# vlog -reportprogress 300 task1.sv 
+# -- Compiling module task1
+# 
+# Top level modules:
+# 	task1
+# End time: 12:14:04 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:04 on Apr 18,2025
+# vlog -reportprogress 300 task1_tb.sv 
+# -- Compiling module task1_tb
+# 
+# Top level modules:
+# 	task1_tb
+# End time: 12:14:04 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:04 on Apr 18,2025
+# vlog -reportprogress 300 task2_tb.sv 
+# -- Compiling module task2_tb
+# 
+# Top level modules:
+# 	task2_tb
+# End time: 12:14:04 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:04 on Apr 18,2025
+# vlog -reportprogress 300 task2.sv 
+# -- Compiling module task2
+# 
+# Top level modules:
+# 	task2
+# End time: 12:14:04 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:04 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3.v 
+# -- Compiling module ram32x3
+# 
+# Top level modules:
+# 	ram32x3
+# End time: 12:14:04 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:04 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3port2.v 
+# -- Compiling module ram32x3port2
+# 
+# Top level modules:
+# 	ram32x3port2
+# End time: 12:14:05 on Apr 18,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:05 on Apr 18,2025
+# vlog -reportprogress 300 De1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 12:14:05 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:05 on Apr 18,2025
+# vlog -reportprogress 300 task3_tb.sv 
+# -- Compiling module task3_tb
+# 
+# Top level modules:
+# 	task3_tb
+# End time: 12:14:05 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:05 on Apr 18,2025
+# vlog -reportprogress 300 task3.sv 
+# -- Compiling module task3
+# 
+# Top level modules:
+# 	task3
+# End time: 12:14:05 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:14:06 on Apr 18,2025, Elapsed time: 0:02:28
+# Errors: 0, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work task2_tb -Lf altera_mf_ver 
+# Start time: 12:14:06 on Apr 18,2025
+# Loading sv_std.std
+# Loading work.task2_tb
+# Loading work.task2
+# ** Error: Cannot open macro file: task2_tb.do
+# Error in macro ./runlab.do line 25
+# Cannot open macro file: task2_tb.do
+#     while executing
+# "do task2_tb.do"
+add wave -position end  sim:/task2_tb/clock
+add wave -position end  sim:/task2_tb/wren
+add wave -position end  sim:/task2_tb/address
+add wave -position end  sim:/task2_tb/data
+add wave -position end  sim:/task2_tb/q
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/joeyk/Documents/EE371/Lab2/task2_tb.do
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:22 on Apr 18,2025
+# vlog -reportprogress 300 task1.sv 
+# -- Compiling module task1
+# 
+# Top level modules:
+# 	task1
+# End time: 12:14:22 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:22 on Apr 18,2025
+# vlog -reportprogress 300 task1_tb.sv 
+# -- Compiling module task1_tb
+# 
+# Top level modules:
+# 	task1_tb
+# End time: 12:14:22 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:22 on Apr 18,2025
+# vlog -reportprogress 300 task2_tb.sv 
+# -- Compiling module task2_tb
+# 
+# Top level modules:
+# 	task2_tb
+# End time: 12:14:22 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:22 on Apr 18,2025
+# vlog -reportprogress 300 task2.sv 
+# -- Compiling module task2
+# 
+# Top level modules:
+# 	task2
+# End time: 12:14:22 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:22 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3.v 
+# -- Compiling module ram32x3
+# 
+# Top level modules:
+# 	ram32x3
+# End time: 12:14:22 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:22 on Apr 18,2025
+# vlog -reportprogress 300 ram32x3port2.v 
+# -- Compiling module ram32x3port2
+# 
+# Top level modules:
+# 	ram32x3port2
+# End time: 12:14:22 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:23 on Apr 18,2025
+# vlog -reportprogress 300 De1_SoC.sv 
+# -- Compiling module DE1_SoC
+# 
+# Top level modules:
+# 	DE1_SoC
+# End time: 12:14:23 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:23 on Apr 18,2025
+# vlog -reportprogress 300 task3_tb.sv 
+# -- Compiling module task3_tb
+# 
+# Top level modules:
+# 	task3_tb
+# End time: 12:14:23 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:14:23 on Apr 18,2025
+# vlog -reportprogress 300 task3.sv 
+# -- Compiling module task3
+# 
+# Top level modules:
+# 	task3
+# End time: 12:14:23 on Apr 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:14:31 on Apr 18,2025, Elapsed time: 0:00:25
+# Errors: 3, Warnings: 0
+# vsim -voptargs=""+acc"" -t 1ps -lib work task2_tb -Lf altera_mf_ver 
+# Start time: 12:14:31 on Apr 18,2025
+# Loading sv_std.std
+# Loading work.task2_tb
+# Loading work.task2
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# ** Note: $stop    : task2_tb.sv(21)
+#    Time: 850 ps  Iteration: 1  Instance: /task2_tb
+# Break in Module task2_tb at task2_tb.sv line 21
+# End time: 14:02:46 on Apr 18,2025, Elapsed time: 1:48:15
+# Errors: 0, Warnings: 0

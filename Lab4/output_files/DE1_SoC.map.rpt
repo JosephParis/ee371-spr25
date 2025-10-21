@@ -1,0 +1,630 @@
+Analysis & Synthesis report for DE1_SoC
+Sat May 10 22:36:08 2025
+Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. Analysis & Synthesis RAM Summary
+  9. Registers Removed During Synthesis
+ 10. General Register Statistics
+ 11. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 12. Source assignments for task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component|altsyncram_lhq1:auto_generated
+ 13. Parameter Settings for User Entity Instance: task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component
+ 14. Parameter Settings for Inferred Entity Instance: task2:t2|lpm_divide:Mod0
+ 15. Parameter Settings for Inferred Entity Instance: task2:t2|lpm_divide:Div0
+ 16. altsyncram Parameter Settings by Entity Instance
+ 17. Port Connectivity Checks: "task2:t2|task2_datapath2:datapath|ram:mem"
+ 18. Post-Synthesis Netlist Statistics for Top Partition
+ 19. Elapsed Time Per Partition
+ 20. Analysis & Synthesis Messages
+ 21. Analysis & Synthesis Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2017  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel MegaCore Function License Agreement, or other 
+applicable license agreement, including, without limitation, 
+that your use is for the sole purpose of programming logic 
+devices manufactured by Intel and sold by Intel or its 
+authorized distributors.  Please refer to the applicable 
+agreement for further details.
+
+
+
++-------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                  ;
++---------------------------------+---------------------------------------------+
+; Analysis & Synthesis Status     ; Successful - Sat May 10 22:36:08 2025       ;
+; Quartus Prime Version           ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
+; Revision Name                   ; DE1_SoC                                     ;
+; Top-level Entity Name           ; topLevel                                    ;
+; Family                          ; Cyclone V                                   ;
+; Logic utilization (in ALMs)     ; N/A                                         ;
+; Total registers                 ; 47                                          ;
+; Total pins                      ; 39                                          ;
+; Total virtual pins              ; 0                                           ;
+; Total block memory bits         ; 256                                         ;
+; Total DSP Blocks                ; 0                                           ;
+; Total HSSI RX PCSs              ; 0                                           ;
+; Total HSSI PMA RX Deserializers ; 0                                           ;
+; Total HSSI TX PCSs              ; 0                                           ;
+; Total HSSI PMA TX Serializers   ; 0                                           ;
+; Total PLLs                      ; 0                                           ;
+; Total DLLs                      ; 0                                           ;
++---------------------------------+---------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                                             ;
++---------------------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                                          ; Setting            ; Default Value      ;
++---------------------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                                          ; 5CSEMA5F31C6       ;                    ;
+; Top-level entity name                                                           ; topLevel           ; DE1_SoC            ;
+; Family name                                                                     ; Cyclone V          ; Cyclone V          ;
+; State Machine Processing                                                        ; User-Encoded       ; Auto               ;
+; Use smart compilation                                                           ; Off                ; Off                ;
+; Enable parallel Assembler and TimeQuest Timing Analyzer during compilation      ; On                 ; On                 ;
+; Enable compact report table                                                     ; Off                ; Off                ;
+; Restructure Multiplexers                                                        ; Auto               ; Auto               ;
+; MLAB Add Timing Constraints For Mixed-Port Feed-Through Mode Setting Don't Care ; Off                ; Off                ;
+; Create Debugging Nodes for IP Cores                                             ; Off                ; Off                ;
+; Preserve fewer node names                                                       ; On                 ; On                 ;
+; OpenCore Plus hardware evaluation                                               ; Enable             ; Enable             ;
+; Verilog Version                                                                 ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                                    ; VHDL_1993          ; VHDL_1993          ;
+; Safe State Machine                                                              ; Off                ; Off                ;
+; Extract Verilog State Machines                                                  ; On                 ; On                 ;
+; Extract VHDL State Machines                                                     ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                               ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                                      ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                                  ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                                         ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                                       ; On                 ; On                 ;
+; Parallel Synthesis                                                              ; On                 ; On                 ;
+; DSP Block Balancing                                                             ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                                              ; On                 ; On                 ;
+; Power-Up Don't Care                                                             ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                                    ; Off                ; Off                ;
+; Remove Duplicate Registers                                                      ; On                 ; On                 ;
+; Ignore CARRY Buffers                                                            ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                                          ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                                           ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                                       ; Off                ; Off                ;
+; Ignore LCELL Buffers                                                            ; Off                ; Off                ;
+; Ignore SOFT Buffers                                                             ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                                  ; Off                ; Off                ;
+; Optimization Technique                                                          ; Balanced           ; Balanced           ;
+; Carry Chain Length                                                              ; 70                 ; 70                 ;
+; Auto Carry Chains                                                               ; On                 ; On                 ;
+; Auto Open-Drain Pins                                                            ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                                           ; Off                ; Off                ;
+; Auto ROM Replacement                                                            ; On                 ; On                 ;
+; Auto RAM Replacement                                                            ; On                 ; On                 ;
+; Auto DSP Block Replacement                                                      ; On                 ; On                 ;
+; Auto Shift Register Replacement                                                 ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                                 ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                                   ; On                 ; On                 ;
+; Strict RAM Replacement                                                          ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                               ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                                          ; Off                ; Off                ;
+; Auto Resource Sharing                                                           ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                                              ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                                              ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                                   ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing                             ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                               ; Off                ; Off                ;
+; Timing-Driven Synthesis                                                         ; On                 ; On                 ;
+; Report Parameter Settings                                                       ; On                 ; On                 ;
+; Report Source Assignments                                                       ; On                 ; On                 ;
+; Report Connectivity Checks                                                      ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                                              ; Off                ; Off                ;
+; Synchronization Register Chain Length                                           ; 3                  ; 3                  ;
+; PowerPlay Power Optimization During Synthesis                                   ; Normal compilation ; Normal compilation ;
+; HDL message level                                                               ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                                 ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report                        ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report                              ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report                       ; 100                ; 100                ;
+; Clock MUX Protection                                                            ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                                     ; Off                ; Off                ;
+; Block Design Naming                                                             ; Auto               ; Auto               ;
+; SDC constraint protection                                                       ; Off                ; Off                ;
+; Synthesis Effort                                                                ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal                    ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                                            ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                                              ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                                     ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                                          ; On                 ; On                 ;
+; Automatic Parallel Synthesis                                                    ; On                 ; On                 ;
+; Partial Reconfiguration Bitstream ID                                            ; Off                ; Off                ;
++---------------------------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 12          ;
+; Maximum allowed            ; 12          ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 12          ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processors 2-12        ;   0.0%      ;
++----------------------------+-------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                         ;
++----------------------------------+-----------------+----------------------------------+------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type                        ; File Name with Absolute Path                                                 ; Library ;
++----------------------------------+-----------------+----------------------------------+------------------------------------------------------------------------------+---------+
+; seg7.sv                          ; yes             ; User SystemVerilog HDL File      ; C:/Users/joeyk/Documents/EE371/Lab4/seg7.sv                                  ;         ;
+; task1.sv                         ; yes             ; User SystemVerilog HDL File      ; C:/Users/joeyk/Documents/EE371/Lab4/task1.sv                                 ;         ;
+; task1_control.sv                 ; yes             ; User SystemVerilog HDL File      ; C:/Users/joeyk/Documents/EE371/Lab4/task1_control.sv                         ;         ;
+; task1_datapath.sv                ; yes             ; User SystemVerilog HDL File      ; C:/Users/joeyk/Documents/EE371/Lab4/task1_datapath.sv                        ;         ;
+; task2.sv                         ; yes             ; User SystemVerilog HDL File      ; C:/Users/joeyk/Documents/EE371/Lab4/task2.sv                                 ;         ;
+; my_array2.mif                    ; yes             ; User Memory Initialization File  ; C:/Users/joeyk/Documents/EE371/Lab4/my_array2.mif                            ;         ;
+; ram.v                            ; yes             ; User Wizard-Generated File       ; C:/Users/joeyk/Documents/EE371/Lab4/ram.v                                    ;         ;
+; task2_control2.sv                ; yes             ; User SystemVerilog HDL File      ; C:/Users/joeyk/Documents/EE371/Lab4/task2_control2.sv                        ;         ;
+; task2_datapath2.sv               ; yes             ; User SystemVerilog HDL File      ; C:/Users/joeyk/Documents/EE371/Lab4/task2_datapath2.sv                       ;         ;
+; topLevel.sv                      ; yes             ; User SystemVerilog HDL File      ; C:/Users/joeyk/Documents/EE371/Lab4/topLevel.sv                              ;         ;
+; altsyncram.tdf                   ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/altsyncram.tdf        ;         ;
+; stratix_ram_block.inc            ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/stratix_ram_block.inc ;         ;
+; lpm_mux.inc                      ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/lpm_mux.inc           ;         ;
+; lpm_decode.inc                   ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/lpm_decode.inc        ;         ;
+; aglobal170.inc                   ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/aglobal170.inc        ;         ;
+; a_rdenreg.inc                    ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/a_rdenreg.inc         ;         ;
+; altrom.inc                       ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/altrom.inc            ;         ;
+; altram.inc                       ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/altram.inc            ;         ;
+; altdpram.inc                     ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/altdpram.inc          ;         ;
+; db/altsyncram_lhq1.tdf           ; yes             ; Auto-Generated Megafunction      ; C:/Users/joeyk/Documents/EE371/Lab4/db/altsyncram_lhq1.tdf                   ;         ;
+; lpm_divide.tdf                   ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/lpm_divide.tdf        ;         ;
+; abs_divider.inc                  ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/abs_divider.inc       ;         ;
+; sign_div_unsign.inc              ; yes             ; Megafunction                     ; c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/sign_div_unsign.inc   ;         ;
+; db/lpm_divide_52m.tdf            ; yes             ; Auto-Generated Megafunction      ; C:/Users/joeyk/Documents/EE371/Lab4/db/lpm_divide_52m.tdf                    ;         ;
+; db/sign_div_unsign_8kh.tdf       ; yes             ; Auto-Generated Megafunction      ; C:/Users/joeyk/Documents/EE371/Lab4/db/sign_div_unsign_8kh.tdf               ;         ;
+; db/alt_u_div_mse.tdf             ; yes             ; Auto-Generated Megafunction      ; C:/Users/joeyk/Documents/EE371/Lab4/db/alt_u_div_mse.tdf                     ;         ;
+; db/lpm_divide_2am.tdf            ; yes             ; Auto-Generated Megafunction      ; C:/Users/joeyk/Documents/EE371/Lab4/db/lpm_divide_2am.tdf                    ;         ;
++----------------------------------+-----------------+----------------------------------+------------------------------------------------------------------------------+---------+
+
+
++--------------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary                  ;
++---------------------------------------------+----------------+
+; Resource                                    ; Usage          ;
++---------------------------------------------+----------------+
+; Estimate of Logic utilization (ALMs needed) ; 81             ;
+;                                             ;                ;
+; Combinational ALUT usage for logic          ; 129            ;
+;     -- 7 input functions                    ; 1              ;
+;     -- 6 input functions                    ; 29             ;
+;     -- 5 input functions                    ; 9              ;
+;     -- 4 input functions                    ; 33             ;
+;     -- <=3 input functions                  ; 57             ;
+;                                             ;                ;
+; Dedicated logic registers                   ; 47             ;
+;                                             ;                ;
+; I/O pins                                    ; 39             ;
+; Total MLAB memory bits                      ; 0              ;
+; Total block memory bits                     ; 256            ;
+;                                             ;                ;
+; Total DSP Blocks                            ; 0              ;
+;                                             ;                ;
+; Maximum fan-out node                        ; CLOCK_50~input ;
+; Maximum fan-out                             ; 55             ;
+; Total fan-out                               ; 736            ;
+; Average fan-out                             ; 2.81           ;
++---------------------------------------------+----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                                                                ;
++-------------------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------------------------------------------------------------------------+---------------------+--------------+
+; Compilation Hierarchy Node                      ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                                ; Entity Name         ; Library Name ;
++-------------------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------------------------------------------------------------------------+---------------------+--------------+
+; |topLevel                                       ; 129 (11)            ; 47 (0)                    ; 256               ; 0          ; 39   ; 0            ; |topLevel                                                                                                          ; topLevel            ; work         ;
+;    |task1:t1|                                   ; 25 (0)              ; 14 (0)                    ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task1:t1                                                                                                 ; task1               ; work         ;
+;       |seg7:display|                            ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task1:t1|seg7:display                                                                                    ; seg7                ; work         ;
+;       |task1_control:ctrl|                      ; 2 (2)               ; 2 (2)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task1:t1|task1_control:ctrl                                                                              ; task1_control       ; work         ;
+;       |task1_datapath:datapath|                 ; 16 (16)             ; 12 (12)                   ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task1:t1|task1_datapath:datapath                                                                         ; task1_datapath      ; work         ;
+;    |task2:t2|                                   ; 93 (4)              ; 33 (0)                    ; 256               ; 0          ; 0    ; 0            ; |topLevel|task2:t2                                                                                                 ; task2               ; work         ;
+;       |lpm_divide:Div0|                         ; 16 (0)              ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task2:t2|lpm_divide:Div0                                                                                 ; lpm_divide          ; work         ;
+;          |lpm_divide_2am:auto_generated|        ; 16 (0)              ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task2:t2|lpm_divide:Div0|lpm_divide_2am:auto_generated                                                   ; lpm_divide_2am      ; work         ;
+;             |sign_div_unsign_8kh:divider|       ; 16 (0)              ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task2:t2|lpm_divide:Div0|lpm_divide_2am:auto_generated|sign_div_unsign_8kh:divider                       ; sign_div_unsign_8kh ; work         ;
+;                |alt_u_div_mse:divider|          ; 16 (16)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task2:t2|lpm_divide:Div0|lpm_divide_2am:auto_generated|sign_div_unsign_8kh:divider|alt_u_div_mse:divider ; alt_u_div_mse       ; work         ;
+;       |lpm_divide:Mod0|                         ; 16 (0)              ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task2:t2|lpm_divide:Mod0                                                                                 ; lpm_divide          ; work         ;
+;          |lpm_divide_52m:auto_generated|        ; 16 (0)              ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task2:t2|lpm_divide:Mod0|lpm_divide_52m:auto_generated                                                   ; lpm_divide_52m      ; work         ;
+;             |sign_div_unsign_8kh:divider|       ; 16 (0)              ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task2:t2|lpm_divide:Mod0|lpm_divide_52m:auto_generated|sign_div_unsign_8kh:divider                       ; sign_div_unsign_8kh ; work         ;
+;                |alt_u_div_mse:divider|          ; 16 (16)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task2:t2|lpm_divide:Mod0|lpm_divide_52m:auto_generated|sign_div_unsign_8kh:divider|alt_u_div_mse:divider ; alt_u_div_mse       ; work         ;
+;       |seg7:tens|                               ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task2:t2|seg7:tens                                                                                       ; seg7                ; work         ;
+;       |task2_control2:control|                  ; 10 (10)             ; 3 (3)                     ; 0                 ; 0          ; 0    ; 0            ; |topLevel|task2:t2|task2_control2:control                                                                          ; task2_control2      ; work         ;
+;       |task2_datapath2:datapath|                ; 40 (40)             ; 30 (30)                   ; 256               ; 0          ; 0    ; 0            ; |topLevel|task2:t2|task2_datapath2:datapath                                                                        ; task2_datapath2     ; work         ;
+;          |ram:mem|                              ; 0 (0)               ; 0 (0)                     ; 256               ; 0          ; 0    ; 0            ; |topLevel|task2:t2|task2_datapath2:datapath|ram:mem                                                                ; ram                 ; work         ;
+;             |altsyncram:altsyncram_component|   ; 0 (0)               ; 0 (0)                     ; 256               ; 0          ; 0    ; 0            ; |topLevel|task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component                                ; altsyncram          ; work         ;
+;                |altsyncram_lhq1:auto_generated| ; 0 (0)               ; 0 (0)                     ; 256               ; 0          ; 0    ; 0            ; |topLevel|task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component|altsyncram_lhq1:auto_generated ; altsyncram_lhq1     ; work         ;
++-------------------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------------------------------------------------------------------------+---------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis RAM Summary                                                                                                                                                                                                  ;
++---------------------------------------------------------------------------------------------------------------------+------------+-------------+--------------+--------------+--------------+--------------+------+---------------+
+; Name                                                                                                                ; Type       ; Mode        ; Port A Depth ; Port A Width ; Port B Depth ; Port B Width ; Size ; MIF           ;
++---------------------------------------------------------------------------------------------------------------------+------------+-------------+--------------+--------------+--------------+--------------+------+---------------+
+; task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component|altsyncram_lhq1:auto_generated|ALTSYNCRAM ; M10K block ; Single Port ; 32           ; 8            ; --           ; --           ; 256  ; my_array2.mif ;
++---------------------------------------------------------------------------------------------------------------------+------------+-------------+--------------+--------------+--------------+--------------+------+---------------+
+
+
++------------------------------------------------------------------------------------+
+; Registers Removed During Synthesis                                                 ;
++-------------------------------------------+----------------------------------------+
+; Register name                             ; Reason for Removal                     ;
++-------------------------------------------+----------------------------------------+
+; task2:t2|task2_control2:control|ps[3..31] ; Stuck at GND due to stuck port data_in ;
+; task1:t1|task1_control:ctrl|ps[2..31]     ; Stuck at GND due to stuck port data_in ;
+; Total Number of Removed Registers = 59    ;                                        ;
++-------------------------------------------+----------------------------------------+
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 47    ;
+; Number of registers using Synchronous Clear  ; 0     ;
+; Number of registers using Synchronous Load   ; 6     ;
+; Number of registers using Asynchronous Clear ; 0     ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 38    ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                     ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                           ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------+
+; 3:1                ; 5 bits    ; 10 LEs        ; 5 LEs                ; 5 LEs                  ; Yes        ; |topLevel|task2:t2|task2_datapath2:datapath|mid[4]   ;
+; 3:1                ; 7 bits    ; 14 LEs        ; 7 LEs                ; 7 LEs                  ; Yes        ; |topLevel|task1:t1|task1_datapath:datapath|A[6]      ;
+; 3:1                ; 5 bits    ; 10 LEs        ; 5 LEs                ; 5 LEs                  ; Yes        ; |topLevel|task2:t2|task2_datapath2:datapath|low[2]   ;
+; 3:1                ; 5 bits    ; 10 LEs        ; 5 LEs                ; 5 LEs                  ; Yes        ; |topLevel|task2:t2|task2_datapath2:datapath|high[0]  ;
+; 4:1                ; 3 bits    ; 6 LEs         ; 6 LEs                ; 0 LEs                  ; Yes        ; |topLevel|task1:t1|task1_datapath:datapath|result[1] ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------+
+; Source assignments for task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component|altsyncram_lhq1:auto_generated ;
++---------------------------------+--------------------+------+-------------------------------------------------------------------+
+; Assignment                      ; Value              ; From ; To                                                                ;
++---------------------------------+--------------------+------+-------------------------------------------------------------------+
+; OPTIMIZE_POWER_DURING_SYNTHESIS ; NORMAL_COMPILATION ; -    ; -                                                                 ;
++---------------------------------+--------------------+------+-------------------------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component ;
++------------------------------------+----------------------+------------------------------------------------------------+
+; Parameter Name                     ; Value                ; Type                                                       ;
++------------------------------------+----------------------+------------------------------------------------------------+
+; BYTE_SIZE_BLOCK                    ; 8                    ; Untyped                                                    ;
+; AUTO_CARRY_CHAINS                  ; ON                   ; AUTO_CARRY                                                 ;
+; IGNORE_CARRY_BUFFERS               ; OFF                  ; IGNORE_CARRY                                               ;
+; AUTO_CASCADE_CHAINS                ; ON                   ; AUTO_CASCADE                                               ;
+; IGNORE_CASCADE_BUFFERS             ; OFF                  ; IGNORE_CASCADE                                             ;
+; WIDTH_BYTEENA                      ; 1                    ; Untyped                                                    ;
+; OPERATION_MODE                     ; SINGLE_PORT          ; Untyped                                                    ;
+; WIDTH_A                            ; 8                    ; Signed Integer                                             ;
+; WIDTHAD_A                          ; 5                    ; Signed Integer                                             ;
+; NUMWORDS_A                         ; 32                   ; Signed Integer                                             ;
+; OUTDATA_REG_A                      ; UNREGISTERED         ; Untyped                                                    ;
+; ADDRESS_ACLR_A                     ; NONE                 ; Untyped                                                    ;
+; OUTDATA_ACLR_A                     ; NONE                 ; Untyped                                                    ;
+; WRCONTROL_ACLR_A                   ; NONE                 ; Untyped                                                    ;
+; INDATA_ACLR_A                      ; NONE                 ; Untyped                                                    ;
+; BYTEENA_ACLR_A                     ; NONE                 ; Untyped                                                    ;
+; WIDTH_B                            ; 1                    ; Untyped                                                    ;
+; WIDTHAD_B                          ; 1                    ; Untyped                                                    ;
+; NUMWORDS_B                         ; 1                    ; Untyped                                                    ;
+; INDATA_REG_B                       ; CLOCK1               ; Untyped                                                    ;
+; WRCONTROL_WRADDRESS_REG_B          ; CLOCK1               ; Untyped                                                    ;
+; RDCONTROL_REG_B                    ; CLOCK1               ; Untyped                                                    ;
+; ADDRESS_REG_B                      ; CLOCK1               ; Untyped                                                    ;
+; OUTDATA_REG_B                      ; UNREGISTERED         ; Untyped                                                    ;
+; BYTEENA_REG_B                      ; CLOCK1               ; Untyped                                                    ;
+; INDATA_ACLR_B                      ; NONE                 ; Untyped                                                    ;
+; WRCONTROL_ACLR_B                   ; NONE                 ; Untyped                                                    ;
+; ADDRESS_ACLR_B                     ; NONE                 ; Untyped                                                    ;
+; OUTDATA_ACLR_B                     ; NONE                 ; Untyped                                                    ;
+; RDCONTROL_ACLR_B                   ; NONE                 ; Untyped                                                    ;
+; BYTEENA_ACLR_B                     ; NONE                 ; Untyped                                                    ;
+; WIDTH_BYTEENA_A                    ; 1                    ; Signed Integer                                             ;
+; WIDTH_BYTEENA_B                    ; 1                    ; Untyped                                                    ;
+; RAM_BLOCK_TYPE                     ; M10K                 ; Untyped                                                    ;
+; BYTE_SIZE                          ; 8                    ; Untyped                                                    ;
+; READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE            ; Untyped                                                    ;
+; READ_DURING_WRITE_MODE_PORT_A      ; NEW_DATA_NO_NBE_READ ; Untyped                                                    ;
+; READ_DURING_WRITE_MODE_PORT_B      ; NEW_DATA_NO_NBE_READ ; Untyped                                                    ;
+; INIT_FILE                          ; my_array2.mif        ; Untyped                                                    ;
+; INIT_FILE_LAYOUT                   ; PORT_A               ; Untyped                                                    ;
+; MAXIMUM_DEPTH                      ; 0                    ; Untyped                                                    ;
+; CLOCK_ENABLE_INPUT_A               ; BYPASS               ; Untyped                                                    ;
+; CLOCK_ENABLE_INPUT_B               ; NORMAL               ; Untyped                                                    ;
+; CLOCK_ENABLE_OUTPUT_A              ; BYPASS               ; Untyped                                                    ;
+; CLOCK_ENABLE_OUTPUT_B              ; NORMAL               ; Untyped                                                    ;
+; CLOCK_ENABLE_CORE_A                ; USE_INPUT_CLKEN      ; Untyped                                                    ;
+; CLOCK_ENABLE_CORE_B                ; USE_INPUT_CLKEN      ; Untyped                                                    ;
+; ENABLE_ECC                         ; FALSE                ; Untyped                                                    ;
+; ECC_PIPELINE_STAGE_ENABLED         ; FALSE                ; Untyped                                                    ;
+; WIDTH_ECCSTATUS                    ; 3                    ; Untyped                                                    ;
+; DEVICE_FAMILY                      ; Cyclone V            ; Untyped                                                    ;
+; CBXI_PARAMETER                     ; altsyncram_lhq1      ; Untyped                                                    ;
++------------------------------------+----------------------+------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: task2:t2|lpm_divide:Mod0 ;
++------------------------+----------------+---------------------------------+
+; Parameter Name         ; Value          ; Type                            ;
++------------------------+----------------+---------------------------------+
+; LPM_WIDTHN             ; 5              ; Untyped                         ;
+; LPM_WIDTHD             ; 4              ; Untyped                         ;
+; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                         ;
+; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                         ;
+; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                         ;
+; CBXI_PARAMETER         ; lpm_divide_52m ; Untyped                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                  ;
++------------------------+----------------+---------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: task2:t2|lpm_divide:Div0 ;
++------------------------+----------------+---------------------------------+
+; Parameter Name         ; Value          ; Type                            ;
++------------------------+----------------+---------------------------------+
+; LPM_WIDTHN             ; 5              ; Untyped                         ;
+; LPM_WIDTHD             ; 4              ; Untyped                         ;
+; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                         ;
+; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                         ;
+; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                         ;
+; CBXI_PARAMETER         ; lpm_divide_2am ; Untyped                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                  ;
++------------------------+----------------+---------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------------------------------------+
+; altsyncram Parameter Settings by Entity Instance                                                                      ;
++-------------------------------------------+---------------------------------------------------------------------------+
+; Name                                      ; Value                                                                     ;
++-------------------------------------------+---------------------------------------------------------------------------+
+; Number of entity instances                ; 1                                                                         ;
+; Entity Instance                           ; task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component ;
+;     -- OPERATION_MODE                     ; SINGLE_PORT                                                               ;
+;     -- WIDTH_A                            ; 8                                                                         ;
+;     -- NUMWORDS_A                         ; 32                                                                        ;
+;     -- OUTDATA_REG_A                      ; UNREGISTERED                                                              ;
+;     -- WIDTH_B                            ; 1                                                                         ;
+;     -- NUMWORDS_B                         ; 1                                                                         ;
+;     -- ADDRESS_REG_B                      ; CLOCK1                                                                    ;
+;     -- OUTDATA_REG_B                      ; UNREGISTERED                                                              ;
+;     -- RAM_BLOCK_TYPE                     ; M10K                                                                      ;
+;     -- READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE                                                                 ;
++-------------------------------------------+---------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------+
+; Port Connectivity Checks: "task2:t2|task2_datapath2:datapath|ram:mem" ;
++------+-------+----------+---------------------------------------------+
+; Port ; Type  ; Severity ; Details                                     ;
++------+-------+----------+---------------------------------------------+
+; data ; Input ; Info     ; Stuck at GND                                ;
+; wren ; Input ; Info     ; Stuck at GND                                ;
++------+-------+----------+---------------------------------------------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; arriav_ff             ; 47                          ;
+;     ENA               ; 33                          ;
+;     ENA SLD           ; 5                           ;
+;     SLD               ; 1                           ;
+;     plain             ; 8                           ;
+; arriav_lcell_comb     ; 131                         ;
+;     arith             ; 20                          ;
+;         0 data inputs ; 5                           ;
+;         1 data inputs ; 2                           ;
+;         2 data inputs ; 9                           ;
+;         3 data inputs ; 4                           ;
+;     extend            ; 1                           ;
+;         7 data inputs ; 1                           ;
+;     normal            ; 100                         ;
+;         0 data inputs ; 1                           ;
+;         1 data inputs ; 2                           ;
+;         2 data inputs ; 16                          ;
+;         3 data inputs ; 10                          ;
+;         4 data inputs ; 33                          ;
+;         5 data inputs ; 9                           ;
+;         6 data inputs ; 29                          ;
+;     shared            ; 10                          ;
+;         0 data inputs ; 2                           ;
+;         1 data inputs ; 8                           ;
+; boundary_port         ; 39                          ;
+; stratixv_ram_block    ; 8                           ;
+;                       ;                             ;
+; Max LUT depth         ; 6.70                        ;
+; Average LUT depth     ; 3.41                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:00     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
+    Info: Processing started: Sat May 10 22:35:53 2025
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE1_SoC -c DE1_SoC
+Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info (12021): Found 1 design units, including 1 entities, in source file seg7.sv
+    Info (12023): Found entity 1: seg7 File: C:/Users/joeyk/Documents/EE371/Lab4/seg7.sv Line: 10
+Info (12021): Found 1 design units, including 1 entities, in source file task1.sv
+    Info (12023): Found entity 1: task1 File: C:/Users/joeyk/Documents/EE371/Lab4/task1.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file task1_control.sv
+    Info (12023): Found entity 1: task1_control File: C:/Users/joeyk/Documents/EE371/Lab4/task1_control.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file task1_datapath.sv
+    Info (12023): Found entity 1: task1_datapath File: C:/Users/joeyk/Documents/EE371/Lab4/task1_datapath.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file task1_tb.sv
+    Info (12023): Found entity 1: task1_tb File: C:/Users/joeyk/Documents/EE371/Lab4/task1_tb.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file task2_control.sv
+    Info (12023): Found entity 1: task2_control File: C:/Users/joeyk/Documents/EE371/Lab4/task2_control.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file task2_datapath.sv
+    Info (12023): Found entity 1: task2_datapath File: C:/Users/joeyk/Documents/EE371/Lab4/task2_datapath.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file task2.sv
+    Info (12023): Found entity 1: task2 File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file task2_tb.sv
+    Info (12023): Found entity 1: task2_tb File: C:/Users/joeyk/Documents/EE371/Lab4/task2_tb.sv Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file ram32x8_tb.sv
+    Info (12023): Found entity 1: ram32x8_tb File: C:/Users/joeyk/Documents/EE371/Lab4/ram32x8_tb.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file ram.v
+    Info (12023): Found entity 1: ram File: C:/Users/joeyk/Documents/EE371/Lab4/ram.v Line: 40
+Info (12021): Found 1 design units, including 1 entities, in source file task2_control2.sv
+    Info (12023): Found entity 1: task2_control2 File: C:/Users/joeyk/Documents/EE371/Lab4/task2_control2.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file task2_datapath2.sv
+    Info (12023): Found entity 1: task2_datapath2 File: C:/Users/joeyk/Documents/EE371/Lab4/task2_datapath2.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file toplevel.sv
+    Info (12023): Found entity 1: topLevel File: C:/Users/joeyk/Documents/EE371/Lab4/topLevel.sv Line: 3
+Info (12127): Elaborating entity "topLevel" for the top level hierarchy
+Info (12128): Elaborating entity "task1" for hierarchy "task1:t1" File: C:/Users/joeyk/Documents/EE371/Lab4/topLevel.sv Line: 14
+Info (12128): Elaborating entity "task1_control" for hierarchy "task1:t1|task1_control:ctrl" File: C:/Users/joeyk/Documents/EE371/Lab4/task1.sv Line: 18
+Info (12128): Elaborating entity "task1_datapath" for hierarchy "task1:t1|task1_datapath:datapath" File: C:/Users/joeyk/Documents/EE371/Lab4/task1.sv Line: 20
+Warning (10230): Verilog HDL assignment warning at task1_datapath.sv(17): truncated value with size 32 to match size of target (4) File: C:/Users/joeyk/Documents/EE371/Lab4/task1_datapath.sv Line: 17
+Info (12128): Elaborating entity "seg7" for hierarchy "task1:t1|seg7:display" File: C:/Users/joeyk/Documents/EE371/Lab4/task1.sv Line: 22
+Info (12128): Elaborating entity "task2" for hierarchy "task2:t2" File: C:/Users/joeyk/Documents/EE371/Lab4/topLevel.sv Line: 15
+Warning (10230): Verilog HDL assignment warning at task2.sv(19): truncated value with size 32 to match size of target (4) File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 19
+Warning (10230): Verilog HDL assignment warning at task2.sv(20): truncated value with size 32 to match size of target (4) File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 20
+Info (12128): Elaborating entity "task2_control2" for hierarchy "task2:t2|task2_control2:control" File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 14
+Info (12128): Elaborating entity "task2_datapath2" for hierarchy "task2:t2|task2_datapath2:datapath" File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 16
+Warning (10230): Verilog HDL assignment warning at task2_datapath2.sv(44): truncated value with size 32 to match size of target (5) File: C:/Users/joeyk/Documents/EE371/Lab4/task2_datapath2.sv Line: 44
+Warning (10230): Verilog HDL assignment warning at task2_datapath2.sv(45): truncated value with size 32 to match size of target (5) File: C:/Users/joeyk/Documents/EE371/Lab4/task2_datapath2.sv Line: 45
+Info (12128): Elaborating entity "ram" for hierarchy "task2:t2|task2_datapath2:datapath|ram:mem" File: C:/Users/joeyk/Documents/EE371/Lab4/task2_datapath2.sv Line: 14
+Info (12128): Elaborating entity "altsyncram" for hierarchy "task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component" File: C:/Users/joeyk/Documents/EE371/Lab4/ram.v Line: 86
+Info (12130): Elaborated megafunction instantiation "task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component" File: C:/Users/joeyk/Documents/EE371/Lab4/ram.v Line: 86
+Info (12133): Instantiated megafunction "task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component" with the following parameter: File: C:/Users/joeyk/Documents/EE371/Lab4/ram.v Line: 86
+    Info (12134): Parameter "clock_enable_input_a" = "BYPASS"
+    Info (12134): Parameter "clock_enable_output_a" = "BYPASS"
+    Info (12134): Parameter "init_file" = "my_array2.mif"
+    Info (12134): Parameter "intended_device_family" = "Cyclone V"
+    Info (12134): Parameter "lpm_hint" = "ENABLE_RUNTIME_MOD=NO"
+    Info (12134): Parameter "lpm_type" = "altsyncram"
+    Info (12134): Parameter "numwords_a" = "32"
+    Info (12134): Parameter "operation_mode" = "SINGLE_PORT"
+    Info (12134): Parameter "outdata_aclr_a" = "NONE"
+    Info (12134): Parameter "outdata_reg_a" = "UNREGISTERED"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M10K"
+    Info (12134): Parameter "read_during_write_mode_port_a" = "NEW_DATA_NO_NBE_READ"
+    Info (12134): Parameter "widthad_a" = "5"
+    Info (12134): Parameter "width_a" = "8"
+    Info (12134): Parameter "width_byteena_a" = "1"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_lhq1.tdf
+    Info (12023): Found entity 1: altsyncram_lhq1 File: C:/Users/joeyk/Documents/EE371/Lab4/db/altsyncram_lhq1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_lhq1" for hierarchy "task2:t2|task2_datapath2:datapath|ram:mem|altsyncram:altsyncram_component|altsyncram_lhq1:auto_generated" File: c:/intelfpga_lite/17.0/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Info (278001): Inferred 2 megafunctions from design logic
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "task2:t2|Mod0" File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 20
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "task2:t2|Div0" File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 19
+Info (12130): Elaborated megafunction instantiation "task2:t2|lpm_divide:Mod0" File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 20
+Info (12133): Instantiated megafunction "task2:t2|lpm_divide:Mod0" with the following parameter: File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 20
+    Info (12134): Parameter "LPM_WIDTHN" = "5"
+    Info (12134): Parameter "LPM_WIDTHD" = "4"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_52m.tdf
+    Info (12023): Found entity 1: lpm_divide_52m File: C:/Users/joeyk/Documents/EE371/Lab4/db/lpm_divide_52m.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_8kh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_8kh File: C:/Users/joeyk/Documents/EE371/Lab4/db/sign_div_unsign_8kh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_mse.tdf
+    Info (12023): Found entity 1: alt_u_div_mse File: C:/Users/joeyk/Documents/EE371/Lab4/db/alt_u_div_mse.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "task2:t2|lpm_divide:Div0" File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 19
+Info (12133): Instantiated megafunction "task2:t2|lpm_divide:Div0" with the following parameter: File: C:/Users/joeyk/Documents/EE371/Lab4/task2.sv Line: 19
+    Info (12134): Parameter "LPM_WIDTHN" = "5"
+    Info (12134): Parameter "LPM_WIDTHD" = "4"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_2am.tdf
+    Info (12023): Found entity 1: lpm_divide_2am File: C:/Users/joeyk/Documents/EE371/Lab4/db/lpm_divide_2am.tdf Line: 25
+Info (286030): Timing-Driven Synthesis is running
+Info (144001): Generated suppressed messages file C:/Users/joeyk/Documents/EE371/Lab4/output_files/DE1_SoC.map.smsg
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 190 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 15 input pins
+    Info (21059): Implemented 24 output pins
+    Info (21061): Implemented 143 logic cells
+    Info (21064): Implemented 8 RAM segments
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 13308 megabytes
+    Info: Processing ended: Sat May 10 22:36:08 2025
+    Info: Elapsed time: 00:00:15
+    Info: Total CPU time (on all processors): 00:00:24
+
+
++------------------------------------------+
+; Analysis & Synthesis Suppressed Messages ;
++------------------------------------------+
+The suppressed messages can be found in C:/Users/joeyk/Documents/EE371/Lab4/output_files/DE1_SoC.map.smsg.
+
+

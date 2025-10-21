@@ -1,0 +1,15 @@
+module topLevel(CLOCK_50, SW, KEY, HEX0, HEX1, LEDR);
+	input logic CLOCK_50;
+	input logic [9:0] SW;
+	input logic [3:0] KEY;
+	output logic [6:0] HEX0, HEX1;
+	output logic [9:0] LEDR;
+	
+	
+	module task1(.CLOCK_50, .SW, .KEY, .HEX0, .LEDR);
+	module task2(.CLOCK_50, .SW, .KEY, .HEX0, .HEX1, .LEDR);
+
+
+
+
+endmodule

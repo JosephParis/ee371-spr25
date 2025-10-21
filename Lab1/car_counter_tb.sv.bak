@@ -1,0 +1,7 @@
+// 
+//
+module car_counter_tb (clock, reset, incr, decr, count);
+  logic clock, reset, incr, decr;
+  logic [4:0] count;
+
+endmodule  // car_counter_tb

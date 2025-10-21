@@ -1,0 +1,10 @@
+module task1(Clock_50, SW, KEY, HEX0, LEDR);
+	input logic [7:0] SW;
+	input logic [3:0] KEY;
+	output logic [6:0] HEX0;
+	output logic [9:9] LEDR;
+
+	
+
+
+endmodule

@@ -1,0 +1,19 @@
+module parking_lot (clock, reset, switches, HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, LEDS);
+
+logic clock, reset;
+logic [1:0] switches;
+logic [6:0] HEX0, HEX1, HEX2, HEX3, HEX4, HEX5;
+logic [1:0] LEDS;
+logic enter, exit;
+logic [4:0] count;
+
+
+assign LEDS[1] = enter;
+assign LEDS[0] = exit;
+
+car_detection detector(.clock, .reset, .outer(switches[1]), 
+.inner(switches[0]), .enter, .exit);
+
+car_counter counter(.clock, .reset, .incr(enter), .decr(exit), .count)
+
+endmodule  // parking_lot

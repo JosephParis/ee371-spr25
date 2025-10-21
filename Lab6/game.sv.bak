@@ -1,0 +1,32 @@
+/* Top level module of the FPGA that takes the onboard resources 
+ * as input and outputs the lines drawn from the VGA port.
+ *
+ * Inputs:
+ *   KEY 			- On board keys of the FPGA
+ *   SW 			- On board switches of the FPGA
+ *   CLOCK_50 		- On board 50 MHz clock of the FPGA
+ *
+ * Outputs:
+ *   HEX 			- On board 7 segment displays of the FPGA
+ *   LEDR 			- On board LEDs of the FPGA
+ *   VGA_R 			- Red data of the VGA connection
+ *   VGA_G 			- Green data of the VGA connection
+ *   VGA_B 			- Blue data of the VGA connection
+ *   VGA_BLANK_N 	- Blanking interval of the VGA connection
+ *   VGA_CLK 		- VGA's clock signal
+ *   VGA_HS 		- Horizontal Sync of the VGA connection
+ *   VGA_SYNC_N 	- Enable signal for the sync of the VGA connection
+ *   VGA_VS 		- Vertical Sync of the VGA connection
+ */
+module game (){
+	input logic  
+	output logic 
+};
+	
+endmodule  // DE1_SoC
+
+
+
+  
+
+  
